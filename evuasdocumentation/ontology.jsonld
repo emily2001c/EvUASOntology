@@ -1,0 +1,4255 @@
+[ {
+  "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#Endurant"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#Event"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#Situation"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid10",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid11"
+  } ]
+}, {
+  "@id" : "_:genid100",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isConductedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid101",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isMonitoredBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid102",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isOperatedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#DroneOperator"
+  } ]
+}, {
+  "@id" : "_:genid103",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#standsIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "_:genid104",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionAborted"
+  } ]
+}, {
+  "@id" : "_:genid105",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid106"
+  } ]
+}, {
+  "@id" : "_:genid106",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#CruisePhase"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#LandingPhase"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#TakeOffPhase"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid11",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#PilotFlying"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid110",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid111"
+  } ]
+}, {
+  "@id" : "_:genid111",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#GPSAvailable"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#GPSUnavailable"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid114",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid115"
+  } ]
+}, {
+  "@id" : "_:genid115",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#MissionSuspended"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid118",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionCancelled"
+  } ]
+}, {
+  "@id" : "_:genid119",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionScheduled"
+  } ]
+}, {
+  "@id" : "_:genid120",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionCompleted"
+  } ]
+}, {
+  "@id" : "_:genid121",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#LandingPhase"
+  } ]
+}, {
+  "@id" : "_:genid122",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+  } ]
+}, {
+  "@id" : "_:genid123",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid124"
+  } ]
+}, {
+  "@id" : "_:genid124",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#GPSAvailable"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#GPSUnavailable"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid127",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSAvailable"
+  } ]
+}, {
+  "@id" : "_:genid128",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+  } ]
+}, {
+  "@id" : "_:genid129",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionScheduled"
+  } ]
+}, {
+  "@id" : "_:genid130",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionBeingReplanned"
+  } ]
+}, {
+  "@id" : "_:genid131",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid132"
+  } ]
+}, {
+  "@id" : "_:genid132",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#MissionSuspended"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid135",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+  } ]
+}, {
+  "@id" : "_:genid136",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid137"
+  } ]
+}, {
+  "@id" : "_:genid137",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#MissionBeingReplanned"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#MissionSuspended"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid14",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isComponentOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "_:genid140",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "_:genid141",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid142"
+  } ]
+}, {
+  "@id" : "_:genid142",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#AuthorizedDroneSchool"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid146",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionSuspended"
+  } ]
+}, {
+  "@id" : "_:genid147",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionOngoing"
+  } ]
+}, {
+  "@id" : "_:genid148",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isExecutedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid149",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#standsIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatus"
+  } ]
+}, {
+  "@id" : "_:genid15",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid150",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isGeneratedIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSFailure"
+  } ]
+}, {
+  "@id" : "_:genid151",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ]
+}, {
+  "@id" : "_:genid152",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ]
+}, {
+  "@id" : "_:genid153",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid154",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"
+  } ]
+}, {
+  "@id" : "_:genid155",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#addresses"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RecoveryEvent"
+  } ]
+}, {
+  "@id" : "_:genid156",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RecoveryAwareness"
+  } ]
+}, {
+  "@id" : "_:genid157",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "_:genid158",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid159",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid163"
+    }, {
+      "@id" : "_:genid161"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid16",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Checklist"
+  } ]
+}, {
+  "@id" : "_:genid161",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasMember"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid163",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasMember"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid164",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isComponentOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GCS"
+  } ]
+}, {
+  "@id" : "_:genid165",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUsedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ]
+}, {
+  "@id" : "_:genid166",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ]
+}, {
+  "@id" : "_:genid167",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"
+  } ]
+}, {
+  "@id" : "_:genid168",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPartOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPlan"
+  } ]
+}, {
+  "@id" : "_:genid169",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasLocation"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ]
+}, {
+  "@id" : "_:genid17",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid170",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskAborted"
+  } ]
+}, {
+  "@id" : "_:genid171",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid172"
+  } ]
+}, {
+  "@id" : "_:genid172",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#TaskOngoing"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#TaskSuspended"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid175",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskCompleted"
+  } ]
+}, {
+  "@id" : "_:genid176",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskOngoing"
+  } ]
+}, {
+  "@id" : "_:genid177",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskOngoing"
+  } ]
+}, {
+  "@id" : "_:genid178",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskOngoing"
+  } ]
+}, {
+  "@id" : "_:genid179",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskSuspended"
+  } ]
+}, {
+  "@id" : "_:genid18",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "_:genid180",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionTask"
+  } ]
+}, {
+  "@id" : "_:genid181",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid182"
+  } ]
+}, {
+  "@id" : "_:genid182",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#Autopilot"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid185",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskSuspended"
+  } ]
+}, {
+  "@id" : "_:genid186",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskOngoing"
+  } ]
+}, {
+  "@id" : "_:genid187",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUASOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "_:genid188",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isSubsystemOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAS"
+  } ]
+}, {
+  "@id" : "_:genid189",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUAVModelOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "_:genid19",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Checklist"
+  } ]
+}, {
+  "@id" : "_:genid190",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUAVTypeOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "_:genid191",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#Endurant"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#Event"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#Situation"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid20",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid21",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#ATCOfficer"
+  } ]
+}, {
+  "@id" : "_:genid22",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid23"
+  } ]
+}, {
+  "@id" : "_:genid23",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#PilotFlying"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid26",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid27",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDeliveredTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid29",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid30"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#ATCOfficer"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid33",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isDisplayedOn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemotePilotConsole"
+  } ]
+}, {
+  "@id" : "_:genid34",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#InstructorController"
+  } ]
+}, {
+  "@id" : "_:genid35",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid36",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#triggers"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailure"
+  } ]
+}, {
+  "@id" : "_:genid37",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#InstructorController"
+  } ]
+}, {
+  "@id" : "_:genid38",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid39",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#triggers"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentRecovery"
+  } ]
+}, {
+  "@id" : "_:genid40",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPartOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPlan"
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#examines"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ]
+}, {
+  "@id" : "_:genid42",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ]
+}, {
+  "@id" : "_:genid43",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Examiner"
+  } ]
+}, {
+  "@id" : "_:genid44",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ]
+}, {
+  "@id" : "_:genid45",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid46",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#addresses"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FailureEvent"
+  } ]
+}, {
+  "@id" : "_:genid47",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FailureAwareness"
+  } ]
+}, {
+  "@id" : "_:genid48",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "_:genid49",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ]
+}, {
+  "@id" : "_:genid50",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasArrivalSite"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#LandingSurface"
+  } ]
+}, {
+  "@id" : "_:genid51",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasDepartureSite"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#TakeOffSurface"
+  } ]
+}, {
+  "@id" : "_:genid52",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasUAVFlown"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "_:genid53",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isExecutedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isFlightOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "_:genid55",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#monitors"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "_:genid56",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#inheresIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAS"
+  } ]
+}, {
+  "@id" : "_:genid57",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ]
+}, {
+  "@id" : "_:genid59",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotFlying"
+  } ]
+}, {
+  "@id" : "_:genid6",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#issuedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#AuthorizedDroneSchool"
+  } ]
+}, {
+  "@id" : "_:genid60",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightModeActive"
+  } ]
+}, {
+  "@id" : "_:genid61",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemotePilotConsole"
+  } ]
+}, {
+  "@id" : "_:genid62",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "_:genid63",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightModeActive"
+  } ]
+}, {
+  "@id" : "_:genid64",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Flight"
+  } ]
+}, {
+  "@id" : "_:genid65",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPhase"
+  } ]
+}, {
+  "@id" : "_:genid66",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid67"
+  } ]
+}, {
+  "@id" : "_:genid67",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#Autopilot"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid7",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "_:genid8"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#ActualFlightRoute"
+  } ]
+}, {
+  "@id" : "_:genid70",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPhase"
+  } ]
+}, {
+  "@id" : "_:genid71",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "_:genid72"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPlan"
+  } ]
+}, {
+  "@id" : "_:genid72",
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasPlannedRoute"
+  } ]
+}, {
+  "@id" : "_:genid73",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isSubsystemOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAS"
+  } ]
+}, {
+  "@id" : "_:genid74",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isComponentOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "_:genid75",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#standsIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSStatus"
+  } ]
+}, {
+  "@id" : "_:genid76",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPS"
+  } ]
+}, {
+  "@id" : "_:genid77",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSUnavailable"
+  } ]
+}, {
+  "@id" : "_:genid78",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSAvailable"
+  } ]
+}, {
+  "@id" : "_:genid79",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#triggers"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSFailure"
+  } ]
+}, {
+  "@id" : "_:genid8",
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasActualRoute"
+  } ]
+}, {
+  "@id" : "_:genid80",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#bringsAbout"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSAvailable"
+  } ]
+}, {
+  "@id" : "_:genid81",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#extinguishes"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#NoGPSFix"
+  } ]
+}, {
+  "@id" : "_:genid82",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#terminates"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSUnavailable"
+  } ]
+}, {
+  "@id" : "_:genid83",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#triggers"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPSRecovery"
+  } ]
+}, {
+  "@id" : "_:genid84",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPS"
+  } ]
+}, {
+  "@id" : "_:genid85",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isStateOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#GPS"
+  } ]
+}, {
+  "@id" : "_:genid86",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "_:genid87",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isInvolvedIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid88"
+  } ]
+}, {
+  "@id" : "_:genid88",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#ComponentFailureTriggering"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#ComponentRecoveryTriggering"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid9",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Alarm"
+  } ]
+}, {
+  "@id" : "_:genid91",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUsedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid92",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isSentBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ]
+}, {
+  "@id" : "_:genid93",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPartOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPlan"
+  } ]
+}, {
+  "@id" : "_:genid94",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasLocation"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ]
+}, {
+  "@id" : "_:genid95",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#involves"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.evuas.net/evuas#Message"
+  } ]
+}, {
+  "@id" : "_:genid96",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPerformedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid97"
+  } ]
+}, {
+  "@id" : "_:genid97",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.evuas.net/evuas#PilotFlying"
+    }, {
+      "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+    } ]
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ACRO",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#SemiAutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ADSAuthorization",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ADSAuthorization"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Relator"
+  }, {
+    "@id" : "_:genid5"
+  }, {
+    "@id" : "_:genid6"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.evuas.net/evuas#Certificate"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#PilotLicence"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ATCOfficer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ATCOfficer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AUTO",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AUTOLAND",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AbnormalProcedures",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "AbnormalProcedures"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Checklist"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Activity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An evuas:Event led by at least one evuas:Agent with the optional purpose of bringing about a situation."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Activity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Event"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ActualFlightRoute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "From ATMONTO, atm:ActualFlightRoute\n\n\"A flight trajectory, i.e., a sequence of track points (atm:AircraftTrackPoint), as determined by  flight track surveillance data.\""
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ActualFlightRoute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid7"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Agent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "@value" : "Any Object that performs an Activity."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Agent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Alarm",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Alarm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AlarmVisualization",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "AlarmVisualization"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Reading"
+  }, {
+    "@id" : "_:genid9"
+  }, {
+    "@id" : "_:genid10"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Aspect",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Aspect"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AuthorizedDroneSchool",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "AuthorizedDroneSchool"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#DroneOperator"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#AutonomousMode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "\"In autonomous mode, the on-board Autopilot is provided with a flight plan [...]. After this mode is activated the ground controller cannot (or is not required to) intervene for the control.\"\n\n(Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "AutonomousMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Autopilot",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Autopilot"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#Component"
+  }, {
+    "@id" : "_:genid14"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Awareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Represents the gufo:Situation of the remote crew's cognitive state in response to an event."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Awareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  }, {
+    "@id" : "_:genid15"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CIRCLE",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CRUISE",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Certificate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Certificate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Relator"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Checklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Checklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ChecklistReading",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ChecklistReading"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPF"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#Reading"
+  }, {
+    "@id" : "_:genid16"
+  }, {
+    "@id" : "_:genid17"
+  }, {
+    "@id" : "_:genid18"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ChecklistRequest",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ChecklistRequest"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPNF"
+  }, {
+    "@id" : "_:genid19"
+  }, {
+    "@id" : "_:genid20"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CommToATC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CommToATC"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid21"
+  }, {
+    "@id" : "_:genid22"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CommToPF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CommToPF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid26"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CommToPNF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CommToPNF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid27"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CommToRC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CommToRC"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid28"
+  }, {
+    "@id" : "_:genid29"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Communication",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Communication"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Component",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Component"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentAvailable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentAvailable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentStatus"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentUnavailable"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentFailure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentFailure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FailureEvent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentFailureAlarm",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentFailureAlarm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Alarm"
+  }, {
+    "@id" : "_:genid33"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentFailureAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentFailureAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FailureAwareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentFailureTriggering",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentFailureTriggering"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid34"
+  }, {
+    "@id" : "_:genid35"
+  }, {
+    "@id" : "_:genid36"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentRecovery",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentRecovery"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#RecoveryEvent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentRecoveryAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentRecoveryAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#RecoveryAwareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentRecoveryTriggering",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentRecoveryTriggering"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid37"
+  }, {
+    "@id" : "_:genid38"
+  }, {
+    "@id" : "_:genid39"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ComponentUnavailable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ComponentUnavailable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CruisePhase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CruisePhase"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPhase"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#CruisePlan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CruisePlan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid40"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#DescentChecklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DescentChecklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#NormalProcedures"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#DroneOperator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DroneOperator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#EmergencyProcedures",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EmergencyProcedures"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Checklist"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Endurant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Endurant"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Event",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A gufo:Type whose instances are events."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Event"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Examiner",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Examiner"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  }, {
+    "@id" : "_:genid41"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ExaminerCertificate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ExaminerCertificate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Certificate"
+  }, {
+    "@id" : "_:genid42"
+  }, {
+    "@id" : "_:genid43"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FBWA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#SemiAutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FBWB",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#SemiAutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FICertificate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FICertificate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Certificate"
+  }, {
+    "@id" : "_:genid44"
+  }, {
+    "@id" : "_:genid45"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FailureAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FailureAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Awareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FailureComm",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FailureComm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid46"
+  }, {
+    "@id" : "_:genid47"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FailureCommToPF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FailureCommToPF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPF"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#FailureComm"
+  }, {
+    "@id" : "_:genid48"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FailureCommToPNF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FailureCommToPNF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPNF"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#FailureComm"
+  }, {
+    "@id" : "_:genid49"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FailureEvent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FailureEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Event"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FixedWingDrone",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAVType"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Flight",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Flight"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid50"
+  }, {
+    "@id" : "_:genid51"
+  }, {
+    "@id" : "_:genid52"
+  }, {
+    "@id" : "_:genid53"
+  }, {
+    "@id" : "_:genid54"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightInstructor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightInstructor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  }, {
+    "@id" : "_:genid55"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightMode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Aspect"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid56"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightModeActive",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightModeActive"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  }, {
+    "@id" : "_:genid57"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightModeRequest",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightModeRequest"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPNF"
+  }, {
+    "@id" : "_:genid58"
+  }, {
+    "@id" : "_:genid59"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightModeSelection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightModeSelection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid60"
+  }, {
+    "@id" : "_:genid61"
+  }, {
+    "@id" : "_:genid62"
+  }, {
+    "@id" : "_:genid63"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightPhase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightPhase"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  }, {
+    "@id" : "_:genid64"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightPhaseTransition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightPhaseTransition"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid65"
+  }, {
+    "@id" : "_:genid66"
+  }, {
+    "@id" : "_:genid70"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#FlightPlan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FlightPlan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid71"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GCS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Ground Control Station"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GCS"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid73"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GNSS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GNSS"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Component"
+  }, {
+    "@id" : "_:genid74"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPS"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#GNSS"
+  }, {
+    "@id" : "_:genid75"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSAvailable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSAvailable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentAvailable"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#GPSStatus"
+  }, {
+    "@id" : "_:genid76"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSFailChecklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSFailChecklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#AbnormalProcedures"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSFailure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSFailure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailure"
+  }, {
+    "@id" : "_:genid77"
+  }, {
+    "@id" : "_:genid78"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSFailureAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSFailureAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailureAwareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSFailureTriggering",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSFailureTriggering"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailureTriggering"
+  }, {
+    "@id" : "_:genid79"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSRecovery",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSRecovery"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentRecovery"
+  }, {
+    "@id" : "_:genid80"
+  }, {
+    "@id" : "_:genid81"
+  }, {
+    "@id" : "_:genid82"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSRecoveryAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSRecoveryAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentRecoveryAwareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSRecoveryTriggering",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSRecoveryTriggering"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentRecoveryTriggering"
+  }, {
+    "@id" : "_:genid83"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentStatus"
+  }, {
+    "@id" : "_:genid84"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GPSUnavailable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "GPSUnavailable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentUnavailable"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#GPSStatus"
+  }, {
+    "@id" : "_:genid85"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#GUIDED",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#HybridDrone",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "@value" : "An evuas:UAVType that allows both configurations of fixed and rotary wings."
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAVType"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#InFlightBriefing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "InFlightBriefing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid86"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#InstructorController",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "InstructorController"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid87"
+  }, {
+    "@id" : "_:genid91"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#InstructorMessage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "InstructorMessage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Message"
+  }, {
+    "@id" : "_:genid92"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#LOITER",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#LandingChecklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LandingChecklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#NormalProcedures"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#LandingPhase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LandingPhase"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPhase"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#LandingPlan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LandingPlan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid93"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#LandingSurface",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LandingSurface"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid94"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MANUAL",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#ManualMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#ManualMode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "\"In manual mode, drones are regulated all the time through a Remote Control (RC) usually known as telemetry, within Visual Line Of Sight (VLOS) and do not require GPS for guidance.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ManualMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Message",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Message"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MessageReading",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MessageReading"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Reading"
+  }, {
+    "@id" : "_:genid95"
+  }, {
+    "@id" : "_:genid96"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Mission",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Mission"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid100"
+  }, {
+    "@id" : "_:genid101"
+  }, {
+    "@id" : "_:genid102"
+  }, {
+    "@id" : "_:genid103"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionAborted",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionAborted"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionAbortion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionAbortion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid104"
+  }, {
+    "@id" : "_:genid105"
+  }, {
+    "@id" : "_:genid110"
+  }, {
+    "@id" : "_:genid114"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionBeingReplanned",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionBeingReplanned"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionCancellation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionCancellation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid118"
+  }, {
+    "@id" : "_:genid119"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionCancelled",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionCancelled"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionCompleted",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionCompleted"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionCompletion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionCompletion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid120"
+  }, {
+    "@id" : "_:genid121"
+  }, {
+    "@id" : "_:genid122"
+  }, {
+    "@id" : "_:genid123"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionInitiation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionInitiation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid127"
+  }, {
+    "@id" : "_:genid128"
+  }, {
+    "@id" : "_:genid129"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionOngoing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionOngoing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionReplanning",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionReplanning"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid130"
+  }, {
+    "@id" : "_:genid131"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionResumption",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionResumption"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid135"
+  }, {
+    "@id" : "_:genid136"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionScheduled",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionScheduled"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  }, {
+    "@id" : "_:genid140"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionStatusAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid141"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionSuspended",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionSuspended"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionSuspension",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionSuspension"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionStatusAssessment"
+  }, {
+    "@id" : "_:genid146"
+  }, {
+    "@id" : "_:genid147"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MissionTask",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MissionTask"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid148"
+  }, {
+    "@id" : "_:genid149"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#MultirotorDrone",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAVType"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#NAA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "National Aviation Authority"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "NAA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#NoGPSFix",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "NoGPSFix"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailureAlarm"
+  }, {
+    "@id" : "_:genid150"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#NormalProcedures",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "NormalProcedures"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Checklist"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A gufo:Kind identifying any physical object."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Pilot",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Pilot"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PilotFlying",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "PilotFlying"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotNonFlying"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PilotLicence",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Relator"
+  }, {
+    "@id" : "_:genid151"
+  }, {
+    "@id" : "_:genid152"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PilotNonFlying",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "PilotNonFlying"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PointLocation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "PointLocation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PreFlightBriefing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "PreFlightBriefing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToRC"
+  }, {
+    "@id" : "_:genid153"
+  }, {
+    "@id" : "_:genid154"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#PreFlightChecklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "PreFlightChecklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#NormalProcedures"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RTL",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Reading",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Reading"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RecoveryAwareness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RecoveryAwareness"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Awareness"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RecoveryComm",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RecoveryComm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  }, {
+    "@id" : "_:genid155"
+  }, {
+    "@id" : "_:genid156"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RecoveryCommToPF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RecoveryCommToPF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPF"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#RecoveryComm"
+  }, {
+    "@id" : "_:genid157"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RecoveryCommToPNF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RecoveryCommToPNF"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#CommToPNF"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#RecoveryComm"
+  }, {
+    "@id" : "_:genid158"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RecoveryEvent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RecoveryEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Event"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Relator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Relator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RemoteCrew",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RemoteCrew"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  }, {
+    "@id" : "_:genid159"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#RemotePilotConsole",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RemotePilotConsole"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Component"
+  }, {
+    "@id" : "_:genid164"
+  }, {
+    "@id" : "_:genid165"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#STABILIZE",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#SemiAutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#SemiAutonomousMode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "\"Drones in semi-autonomous assisted mode are governed by a ground operator, with assistance from the autopilot, constituting various sensors including GPS.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "SemiAutonomousMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#Situation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Loan frome gUFO. In EvUAS, an Activity or an Event brings about a Situation and terminates another Situation. A Situation has duration in time which can be deducted from the time instants defining the time interval in which the Activity or the Event takes place."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Situation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TAKEOFF",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.evuas.net/evuas#needsGPS" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.evuas.net/evuas#AutonomousMode"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TKICertificate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TKICertificate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Certificate"
+  }, {
+    "@id" : "_:genid166"
+  }, {
+    "@id" : "_:genid167"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TakeOffChecklist",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TakeOffChecklist"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#NormalProcedures"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TakeOffPhase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TakeOffPhase"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightPhase"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TakeOffPlan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TakeOffPlan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid168"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TakeOffSurface",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TakeOffSurface"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid169"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskAborted",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskAborted"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskAbortion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskAbortion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment"
+  }, {
+    "@id" : "_:genid170"
+  }, {
+    "@id" : "_:genid171"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskCompleted",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskCompleted"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskCompletion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskCompletion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment"
+  }, {
+    "@id" : "_:genid175"
+  }, {
+    "@id" : "_:genid176"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskInitiation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskInitiation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment"
+  }, {
+    "@id" : "_:genid177"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskOngoing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskOngoing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskResumption",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskResumption"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment"
+  }, {
+    "@id" : "_:genid178"
+  }, {
+    "@id" : "_:genid179"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  }, {
+    "@id" : "_:genid180"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskStatusAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  }, {
+    "@id" : "_:genid181"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskSuspended",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskSuspended"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatus"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TaskSuspension",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TaskSuspension"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#TaskStatusAssessment"
+  }, {
+    "@id" : "_:genid185"
+  }, {
+    "@id" : "_:genid186"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TheoreticalKnowledgeInstructor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#UAS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UAS"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid187"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#UAV",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UAV"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  }, {
+    "@id" : "_:genid188"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#UAVModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "@value" : "A gufo:Subkind of of gufo:Kind UAV."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UAVModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  }, {
+    "@id" : "_:genid189"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#UAVType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "@value" : "A gufo:Subkind of of gufo:Kind UAV."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UAVType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  }, {
+    "@id" : "_:genid190"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#addresses",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "addresses"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#bringsAbout",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Based on gufo:broughtAbout. Identifies the Situation that is brough about by Event"
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "bringsAbout"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Event"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#conducts",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "conducts"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isConductedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#examines",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "examines"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isExaminedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#extinguishes",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "extinguishes"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isExtinguishedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#generates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "generates"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isGeneratedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasActualRoute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasActualRoute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasFlightRoute"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isActualFlightRouteOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasAltitude",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasAltitude"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasArrivalSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasArrivalSite"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Flight"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#TakeOffSurface"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasAuthorizationID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasAuthorizationID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#ADSAuthorization"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasCertificateID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasCertificateID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Certificate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasCountry",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasCountry"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasCrewID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasCrewID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasDepartureSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasDepartureSite"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Flight"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#LandingSurface"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasDescription",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasDescription"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionTask"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasExpiryDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasExpiryDate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Relator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasFlightHours",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasFlightHours"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasFlightID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasFlightID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Flight"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasFlightRoute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasFlightRoute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Flight"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasGCSID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasGCSID"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasIssueDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasIssueDate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Relator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasLatitude",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasLatitude"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasLicenceID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasLicenceID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#PilotLicence"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasLocation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasLocation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasLongitude",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasLongitude"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#PointLocation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasMember",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasMember"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isMemberOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasMessage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasMessage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailureAlarm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasMissionID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasMissionID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasModeName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasModeName"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasName"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#AuthorizedDroneSchool"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#Examiner"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#NAA"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasPlannedRoute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasPlannedRoute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#hasFlightRoute"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isPlannedRouteOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasRegistrationNumber",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasRegistrationNumber"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasTask",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasTask"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionTask"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isTaskOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasText",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasText"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Message"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasTimeStamp",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasTimeStamp"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Message"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasTopic",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasTopic"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Communication"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasUASID",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasUASID"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasUAVFlown",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasUAVFlown"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasUAVModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasUAVModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAVModel"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUAVModelOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#hasUAVType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hasUAVType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAVType"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isUAVTypeOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#holdsThrough",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "holdsThrough"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2006/time#Interval"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#inheresIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "inheresIn"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Aspect"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "_:genid1"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#involves",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "involves"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#isInvolvedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isActualFlightRouteOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isActualFlightRouteOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isComponentOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isComponentOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Component"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAV"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isConductedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isConductedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isDeliveredTo",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isDeliveredTo"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isDisplayedOn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isDisplayedOn"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#ComponentFailureAlarm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemotePilotConsole"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isEmployeeOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isEmployeeOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Examiner"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  }, {
+    "@id" : "http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#AuthorizedDroneSchool"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isExaminedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isExaminedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isExecutedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isExecutedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isExtinguishedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isExtinguishedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isFlightOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isFlightOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isGeneratedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@type" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "@value" : "An adaptation of gufo:wasCreatedIn."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isGeneratedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isInvolvedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isInvolvedIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isMemberOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isMemberOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Pilot"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#RemoteCrew"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isMonitoredBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isMonitoredBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#monitors"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isOperatedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isOperatedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#operates"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isPartOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isPartOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isPerformedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isPerformedBy"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#performs"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isPlannedRouteOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isPlannedRouteOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isSentBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isSentBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isStateOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isStateOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#standsIn"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isSubsystemOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A variation of gufo:isComponentOf, inspired from ATMONTO; UAV and GCS are subsystems of system UAS."
+  } ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isSubsystemOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#UAS"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isTaskOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isTaskOf"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#MissionTask"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isUASOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isUASOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isUAVModelOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isUAVModelOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isUAVTypeOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isUAVTypeOf"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#isUsedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "isUsedBy"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.evuas.net/evuas#uses"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#issuedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "issuedBy"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#issuedTo",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "issuedTo"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#monitors",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "monitors"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightInstructor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#needsGPS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "needsGPS"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#FlightMode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#operates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "operates"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#DroneOperator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Mission"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#performs",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "performs"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Activity"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#standsIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "standsIn"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Endurant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#terminates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "terminates"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Event"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Situation"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#triggers",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "triggers"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuas#uses",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "uses"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.evuas.net/evuas#Agent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.evuas.net/evuas#Object"
+  } ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#float",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2001/XMLSchema#string",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.evuas.net/evuasw3.org/2006/time#Interval",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+} ]

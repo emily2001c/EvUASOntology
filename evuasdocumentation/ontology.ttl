@@ -1,0 +1,2176 @@
+@prefix : <http://www.evuas.net/evuas#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.evuas.net/evuas#> .
+
+<http://www.evuas.net/evuas> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment
+<http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label
+<http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral
+<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> rdf:type rdfs:Datatype .
+
+
+###  http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> rdf:type rdfs:Datatype .
+
+
+###  http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> rdf:type rdfs:Datatype .
+
+
+###  http://www.evuas.net/evuasw3.org/2001/XMLSchema#float
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> rdf:type rdfs:Datatype .
+
+
+###  http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer> rdf:type rdfs:Datatype .
+
+
+###  http://www.evuas.net/evuasw3.org/2001/XMLSchema#string
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.evuas.net/evuas#addresses
+:addresses rdf:type owl:ObjectProperty ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "addresses"@en .
+
+
+###  http://www.evuas.net/evuas#bringsAbout
+:bringsAbout rdf:type owl:ObjectProperty ;
+             rdfs:domain :Event ;
+             rdfs:range :Situation ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Based on gufo:broughtAbout. Identifies the Situation that is brough about by Event"@en ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "bringsAbout"@en .
+
+
+###  http://www.evuas.net/evuas#conducts
+:conducts rdf:type owl:ObjectProperty ;
+          owl:inverseOf :isConductedBy ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "conducts"@en .
+
+
+###  http://www.evuas.net/evuas#examines
+:examines rdf:type owl:ObjectProperty ;
+          owl:inverseOf :isExaminedBy ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "examines"@en .
+
+
+###  http://www.evuas.net/evuas#extinguishes
+:extinguishes rdf:type owl:ObjectProperty ;
+              owl:inverseOf :isExtinguishedIn ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "extinguishes"@en .
+
+
+###  http://www.evuas.net/evuas#generates
+:generates rdf:type owl:ObjectProperty ;
+           owl:inverseOf :isGeneratedIn ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "generates"@en .
+
+
+###  http://www.evuas.net/evuas#hasActualRoute
+:hasActualRoute rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf :hasFlightRoute ;
+                owl:inverseOf :isActualFlightRouteOf ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasActualRoute"@en .
+
+
+###  http://www.evuas.net/evuas#hasArrivalSite
+:hasArrivalSite rdf:type owl:ObjectProperty ;
+                rdfs:domain :Flight ;
+                rdfs:range :TakeOffSurface ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasArrivalSite"@en .
+
+
+###  http://www.evuas.net/evuas#hasDepartureSite
+:hasDepartureSite rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Flight ;
+                  rdfs:range :LandingSurface ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasDepartureSite"@en .
+
+
+###  http://www.evuas.net/evuas#hasFlightRoute
+:hasFlightRoute rdf:type owl:ObjectProperty ;
+                rdfs:domain :Flight ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightRoute"@en .
+
+
+###  http://www.evuas.net/evuas#hasLocation
+:hasLocation rdf:type owl:ObjectProperty ;
+             rdfs:range :PointLocation ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLocation"@en .
+
+
+###  http://www.evuas.net/evuas#hasMember
+:hasMember rdf:type owl:ObjectProperty ;
+           owl:inverseOf :isMemberOf ;
+           rdfs:domain :RemoteCrew ;
+           rdfs:range :Pilot ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMember"@en .
+
+
+###  http://www.evuas.net/evuas#hasPlannedRoute
+:hasPlannedRoute rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf :hasFlightRoute ;
+                 owl:inverseOf :isPlannedRouteOf ;
+                 <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasPlannedRoute"@en .
+
+
+###  http://www.evuas.net/evuas#hasTask
+:hasTask rdf:type owl:ObjectProperty ;
+         owl:inverseOf :isTaskOf ;
+         rdfs:domain :MissionTask ;
+         rdfs:range :Mission ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTask"@en .
+
+
+###  http://www.evuas.net/evuas#hasUAVFlown
+:hasUAVFlown rdf:type owl:ObjectProperty ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVFlown"@en .
+
+
+###  http://www.evuas.net/evuas#hasUAVModel
+:hasUAVModel rdf:type owl:ObjectProperty ;
+             owl:inverseOf :isUAVModelOf ;
+             rdfs:domain :UAV ;
+             rdfs:range :UAVModel ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVModel"@en .
+
+
+###  http://www.evuas.net/evuas#hasUAVType
+:hasUAVType rdf:type owl:ObjectProperty ;
+            owl:inverseOf :isUAVTypeOf ;
+            rdfs:domain :UAV ;
+            rdfs:range :UAVType ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVType"@en .
+
+
+###  http://www.evuas.net/evuas#holdsThrough
+:holdsThrough rdf:type owl:ObjectProperty ;
+              rdfs:domain :Situation ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2006/time#Interval> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "holdsThrough"@en .
+
+
+###  http://www.evuas.net/evuas#inheresIn
+:inheresIn rdf:type owl:ObjectProperty ;
+           rdfs:domain :Aspect ;
+           rdfs:range [ rdf:type owl:Class ;
+                        owl:unionOf ( :Endurant
+                                      :Event
+                                      :Situation
+                                    )
+                      ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "inheresIn"@en .
+
+
+###  http://www.evuas.net/evuas#involves
+:involves rdf:type owl:ObjectProperty ;
+          owl:inverseOf :isInvolvedIn ;
+          rdfs:domain :Activity ;
+          rdfs:range :Object ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "involves"@en .
+
+
+###  http://www.evuas.net/evuas#isActualFlightRouteOf
+:isActualFlightRouteOf rdf:type owl:ObjectProperty ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isActualFlightRouteOf"@en .
+
+
+###  http://www.evuas.net/evuas#isComponentOf
+:isComponentOf rdf:type owl:ObjectProperty ;
+               rdfs:domain :Component ;
+               rdfs:range :UAV ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isComponentOf"@en .
+
+
+###  http://www.evuas.net/evuas#isConductedBy
+:isConductedBy rdf:type owl:ObjectProperty ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isConductedBy"@en .
+
+
+###  http://www.evuas.net/evuas#isDeliveredTo
+:isDeliveredTo rdf:type owl:ObjectProperty ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isDeliveredTo"@en .
+
+
+###  http://www.evuas.net/evuas#isDisplayedOn
+:isDisplayedOn rdf:type owl:ObjectProperty ;
+               rdfs:domain :ComponentFailureAlarm ;
+               rdfs:range :RemotePilotConsole ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isDisplayedOn"@en .
+
+
+###  http://www.evuas.net/evuas#isEmployeeOf
+:isEmployeeOf rdf:type owl:ObjectProperty ;
+              rdfs:domain :Examiner ,
+                          :FlightInstructor ,
+                          :TheoreticalKnowledgeInstructor ;
+              rdfs:range :AuthorizedDroneSchool ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isEmployeeOf"@en .
+
+
+###  http://www.evuas.net/evuas#isExaminedBy
+:isExaminedBy rdf:type owl:ObjectProperty ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExaminedBy"@en .
+
+
+###  http://www.evuas.net/evuas#isExecutedBy
+:isExecutedBy rdf:type owl:ObjectProperty ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExecutedBy"@en .
+
+
+###  http://www.evuas.net/evuas#isExtinguishedIn
+:isExtinguishedIn rdf:type owl:ObjectProperty ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExtinguishedIn"@en .
+
+
+###  http://www.evuas.net/evuas#isFlightOf
+:isFlightOf rdf:type owl:ObjectProperty ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isFlightOf"@en .
+
+
+###  http://www.evuas.net/evuas#isGeneratedIn
+:isGeneratedIn rdf:type owl:ObjectProperty ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An adaptation of gufo:wasCreatedIn."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isGeneratedIn"@en .
+
+
+###  http://www.evuas.net/evuas#isInvolvedIn
+:isInvolvedIn rdf:type owl:ObjectProperty ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isInvolvedIn"@en .
+
+
+###  http://www.evuas.net/evuas#isMemberOf
+:isMemberOf rdf:type owl:ObjectProperty ;
+            rdfs:domain :Pilot ;
+            rdfs:range :RemoteCrew ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isMemberOf"@en .
+
+
+###  http://www.evuas.net/evuas#isMonitoredBy
+:isMonitoredBy rdf:type owl:ObjectProperty ;
+               owl:inverseOf :monitors ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isMonitoredBy"@en .
+
+
+###  http://www.evuas.net/evuas#isOperatedBy
+:isOperatedBy rdf:type owl:ObjectProperty ;
+              owl:inverseOf :operates ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isOperatedBy"@en .
+
+
+###  http://www.evuas.net/evuas#isPartOf
+:isPartOf rdf:type owl:ObjectProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPartOf"@en .
+
+
+###  http://www.evuas.net/evuas#isPerformedBy
+:isPerformedBy rdf:type owl:ObjectProperty ;
+               owl:inverseOf :performs ;
+               rdfs:domain :Activity ;
+               rdfs:range :Agent ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPerformedBy"@en .
+
+
+###  http://www.evuas.net/evuas#isPlannedRouteOf
+:isPlannedRouteOf rdf:type owl:ObjectProperty ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPlannedRouteOf"@en .
+
+
+###  http://www.evuas.net/evuas#isSentBy
+:isSentBy rdf:type owl:ObjectProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isSentBy"@en .
+
+
+###  http://www.evuas.net/evuas#isStateOf
+:isStateOf rdf:type owl:ObjectProperty ;
+           owl:inverseOf :standsIn ;
+           rdfs:domain :Situation ;
+           rdfs:range :Endurant ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isStateOf"@en .
+
+
+###  http://www.evuas.net/evuas#isSubsystemOf
+:isSubsystemOf rdf:type owl:ObjectProperty ;
+               rdfs:range :UAS ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A variation of gufo:isComponentOf, inspired from ATMONTO; UAV and GCS are subsystems of system UAS."@en ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isSubsystemOf"@en .
+
+
+###  http://www.evuas.net/evuas#isTaskOf
+:isTaskOf rdf:type owl:ObjectProperty ;
+          rdfs:domain :MissionTask ;
+          rdfs:range :Mission ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isTaskOf"@en .
+
+
+###  http://www.evuas.net/evuas#isUASOf
+:isUASOf rdf:type owl:ObjectProperty ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUASOf"@en .
+
+
+###  http://www.evuas.net/evuas#isUAVModelOf
+:isUAVModelOf rdf:type owl:ObjectProperty ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUAVModelOf"@en .
+
+
+###  http://www.evuas.net/evuas#isUAVTypeOf
+:isUAVTypeOf rdf:type owl:ObjectProperty ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUAVTypeOf"@en .
+
+
+###  http://www.evuas.net/evuas#isUsedBy
+:isUsedBy rdf:type owl:ObjectProperty ;
+          owl:inverseOf :uses ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUsedBy"@en .
+
+
+###  http://www.evuas.net/evuas#issuedBy
+:issuedBy rdf:type owl:ObjectProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "issuedBy"@en .
+
+
+###  http://www.evuas.net/evuas#issuedTo
+:issuedTo rdf:type owl:ObjectProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "issuedTo"@en .
+
+
+###  http://www.evuas.net/evuas#monitors
+:monitors rdf:type owl:ObjectProperty ;
+          rdfs:domain :FlightInstructor ;
+          rdfs:range :Mission ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "monitors"@en .
+
+
+###  http://www.evuas.net/evuas#operates
+:operates rdf:type owl:ObjectProperty ;
+          rdfs:domain :DroneOperator ;
+          rdfs:range :Mission ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "operates"@en .
+
+
+###  http://www.evuas.net/evuas#performs
+:performs rdf:type owl:ObjectProperty ;
+          rdfs:domain :Agent ;
+          rdfs:range :Activity ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "performs"@en .
+
+
+###  http://www.evuas.net/evuas#standsIn
+:standsIn rdf:type owl:ObjectProperty ;
+          rdfs:domain :Endurant ;
+          rdfs:range :Situation ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "standsIn"@en .
+
+
+###  http://www.evuas.net/evuas#terminates
+:terminates rdf:type owl:ObjectProperty ;
+            rdfs:domain :Event ;
+            rdfs:range :Situation ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "terminates"@en .
+
+
+###  http://www.evuas.net/evuas#triggers
+:triggers rdf:type owl:ObjectProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "triggers"@en .
+
+
+###  http://www.evuas.net/evuas#uses
+:uses rdf:type owl:ObjectProperty ;
+      rdfs:domain :Agent ;
+      rdfs:range :Object ;
+      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "uses"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.evuas.net/evuas#hasAltitude
+:hasAltitude rdf:type owl:DatatypeProperty ;
+             rdfs:domain :PointLocation ;
+             rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasAltitude"@en .
+
+
+###  http://www.evuas.net/evuas#hasAuthorizationID
+:hasAuthorizationID rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :ADSAuthorization ;
+                    rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasAuthorizationID"@en .
+
+
+###  http://www.evuas.net/evuas#hasCertificateID
+:hasCertificateID rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Certificate ;
+                  rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCertificateID"@en .
+
+
+###  http://www.evuas.net/evuas#hasCountry
+:hasCountry rdf:type owl:DatatypeProperty ;
+            rdfs:domain :NAA ;
+            rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCountry"@en .
+
+
+###  http://www.evuas.net/evuas#hasCrewID
+:hasCrewID rdf:type owl:DatatypeProperty ;
+           rdfs:domain :RemoteCrew ;
+           rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCrewID"@en .
+
+
+###  http://www.evuas.net/evuas#hasDescription
+:hasDescription rdf:type owl:DatatypeProperty ;
+                rdfs:domain :MissionTask ;
+                rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasDescription"@en .
+
+
+###  http://www.evuas.net/evuas#hasExpiryDate
+:hasExpiryDate rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Relator ;
+               rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasExpiryDate"@en .
+
+
+###  http://www.evuas.net/evuas#hasFlightHours
+:hasFlightHours rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Pilot ;
+                rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer> ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightHours"@en .
+
+
+###  http://www.evuas.net/evuas#hasFlightID
+:hasFlightID rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Flight ;
+             rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightID"@en .
+
+
+###  http://www.evuas.net/evuas#hasGCSID
+:hasGCSID rdf:type owl:DatatypeProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasGCSID"@en .
+
+
+###  http://www.evuas.net/evuas#hasIssueDate
+:hasIssueDate rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Relator ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasIssueDate"@en .
+
+
+###  http://www.evuas.net/evuas#hasLatitude
+:hasLatitude rdf:type owl:DatatypeProperty ;
+             rdfs:domain :PointLocation ;
+             rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLatitude"@en .
+
+
+###  http://www.evuas.net/evuas#hasLicenceID
+:hasLicenceID rdf:type owl:DatatypeProperty ;
+              rdfs:domain :PilotLicence ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLicenceID"@en .
+
+
+###  http://www.evuas.net/evuas#hasLongitude
+:hasLongitude rdf:type owl:DatatypeProperty ;
+              rdfs:domain :PointLocation ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLongitude"@en .
+
+
+###  http://www.evuas.net/evuas#hasMessage
+:hasMessage rdf:type owl:DatatypeProperty ;
+            rdfs:domain :ComponentFailureAlarm ;
+            rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMessage"@en .
+
+
+###  http://www.evuas.net/evuas#hasMissionID
+:hasMissionID rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Mission ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMissionID"@en .
+
+
+###  http://www.evuas.net/evuas#hasModeName
+:hasModeName rdf:type owl:DatatypeProperty ;
+             rdfs:domain :FlightMode ;
+             rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasModeName"@en .
+
+
+###  http://www.evuas.net/evuas#hasName
+:hasName rdf:type owl:DatatypeProperty ;
+         rdfs:domain :AuthorizedDroneSchool ,
+                     :Examiner ,
+                     :FlightInstructor ,
+                     :NAA ,
+                     :Pilot ,
+                     :TheoreticalKnowledgeInstructor ;
+         rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasName"@en .
+
+
+###  http://www.evuas.net/evuas#hasRegistrationNumber
+:hasRegistrationNumber rdf:type owl:DatatypeProperty ;
+                       rdfs:domain :UAV ;
+                       rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasRegistrationNumber"@en .
+
+
+###  http://www.evuas.net/evuas#hasText
+:hasText rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Message ;
+         rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasText"@en .
+
+
+###  http://www.evuas.net/evuas#hasTimeStamp
+:hasTimeStamp rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Message ;
+              rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTimeStamp"@en .
+
+
+###  http://www.evuas.net/evuas#hasTopic
+:hasTopic rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Communication ;
+          rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTopic"@en .
+
+
+###  http://www.evuas.net/evuas#hasUASID
+:hasUASID rdf:type owl:DatatypeProperty ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUASID"@en .
+
+
+###  http://www.evuas.net/evuas#needsGPS
+:needsGPS rdf:type owl:DatatypeProperty ;
+          rdfs:domain :FlightMode ;
+          rdfs:range <http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "needsGPS"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.evuas.net/evuas#ADSAuthorization
+:ADSAuthorization rdf:type owl:Class ;
+                  rdfs:subClassOf :Relator ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :issuedBy ;
+                                    owl:someValuesFrom :NAA
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :issuedTo ;
+                                    owl:someValuesFrom :AuthorizedDroneSchool
+                                  ] ;
+                  owl:disjointWith :Certificate ,
+                                   :PilotLicence ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ADSAuthorization"@en .
+
+
+###  http://www.evuas.net/evuas#ATCOfficer
+:ATCOfficer rdf:type owl:Class ;
+            rdfs:subClassOf :Agent ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ATCOfficer"@en .
+
+
+###  http://www.evuas.net/evuas#AbnormalProcedures
+:AbnormalProcedures rdf:type owl:Class ;
+                    rdfs:subClassOf :Checklist ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AbnormalProcedures"@en .
+
+
+###  http://www.evuas.net/evuas#Activity
+:Activity rdf:type owl:Class ;
+          rdfs:subClassOf :Event ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An evuas:Event led by at least one evuas:Agent with the optional purpose of bringing about a situation."@en ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Activity"@en .
+
+
+###  http://www.evuas.net/evuas#ActualFlightRoute
+:ActualFlightRoute rdf:type owl:Class ;
+                   rdfs:subClassOf :Object ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty [ owl:inverseOf :hasActualRoute
+                                                    ] ;
+                                     owl:someValuesFrom :ActualFlightRoute
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> """From ATMONTO, atm:ActualFlightRoute
+
+\"A flight trajectory, i.e., a sequence of track points (atm:AircraftTrackPoint), as determined by  flight track surveillance data.\""""@en ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ActualFlightRoute"@en .
+
+
+###  http://www.evuas.net/evuas#Agent
+:Agent rdf:type owl:Class ;
+       rdfs:subClassOf :Object ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Any Object that performs an Activity."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Agent"@en .
+
+
+###  http://www.evuas.net/evuas#Alarm
+:Alarm rdf:type owl:Class ;
+       rdfs:subClassOf :Object ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Alarm"@en .
+
+
+###  http://www.evuas.net/evuas#AlarmVisualization
+:AlarmVisualization rdf:type owl:Class ;
+                    rdfs:subClassOf :Reading ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :involves ;
+                                      owl:someValuesFrom :Alarm
+                                    ] ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :isPerformedBy ;
+                                      owl:someValuesFrom [ rdf:type owl:Class ;
+                                                           owl:unionOf ( :PilotFlying
+                                                                         :PilotNonFlying
+                                                                       )
+                                                         ]
+                                    ] ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AlarmVisualization"@en .
+
+
+###  http://www.evuas.net/evuas#Aspect
+:Aspect rdf:type owl:Class ;
+        rdfs:subClassOf :Endurant ;
+        <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Aspect"@en .
+
+
+###  http://www.evuas.net/evuas#AuthorizedDroneSchool
+:AuthorizedDroneSchool rdf:type owl:Class ;
+                       rdfs:subClassOf :DroneOperator ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AuthorizedDroneSchool"@en .
+
+
+###  http://www.evuas.net/evuas#AutonomousMode
+:AutonomousMode rdf:type owl:Class ;
+                rdfs:subClassOf :FlightMode ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> """\"In autonomous mode, the on-board Autopilot is provided with a flight plan [...]. After this mode is activated the ground controller cannot (or is not required to) intervene for the control.\"
+
+(Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"""@en ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AutonomousMode"@en .
+
+
+###  http://www.evuas.net/evuas#Autopilot
+:Autopilot rdf:type owl:Class ;
+           rdfs:subClassOf :Agent ,
+                           :Component ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isComponentOf ;
+                             owl:someValuesFrom :UAV
+                           ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Autopilot"@en .
+
+
+###  http://www.evuas.net/evuas#Awareness
+:Awareness rdf:type owl:Class ;
+           rdfs:subClassOf :Situation ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isStateOf ;
+                             owl:someValuesFrom :RemoteCrew
+                           ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Represents the gufo:Situation of the remote crew's cognitive state in response to an event."@en ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Awareness"@en .
+
+
+###  http://www.evuas.net/evuas#Certificate
+:Certificate rdf:type owl:Class ;
+             rdfs:subClassOf :Relator ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Certificate"@en .
+
+
+###  http://www.evuas.net/evuas#Checklist
+:Checklist rdf:type owl:Class ;
+           rdfs:subClassOf :Object ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Checklist"@en .
+
+
+###  http://www.evuas.net/evuas#ChecklistReading
+:ChecklistReading rdf:type owl:Class ;
+                  rdfs:subClassOf :CommToPF ,
+                                  :Reading ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :involves ;
+                                    owl:someValuesFrom :Checklist
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isDeliveredTo ;
+                                    owl:someValuesFrom :PilotFlying
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isPerformedBy ;
+                                    owl:someValuesFrom :PilotNonFlying
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ChecklistReading"@en .
+
+
+###  http://www.evuas.net/evuas#ChecklistRequest
+:ChecklistRequest rdf:type owl:Class ;
+                  rdfs:subClassOf :CommToPNF ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :involves ;
+                                    owl:someValuesFrom :Checklist
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isPerformedBy ;
+                                    owl:someValuesFrom :PilotFlying
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ChecklistRequest"@en .
+
+
+###  http://www.evuas.net/evuas#CommToATC
+:CommToATC rdf:type owl:Class ;
+           rdfs:subClassOf :Communication ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isDeliveredTo ;
+                             owl:someValuesFrom :ATCOfficer
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isPerformedBy ;
+                             owl:someValuesFrom [ rdf:type owl:Class ;
+                                                  owl:unionOf ( :PilotFlying
+                                                                :PilotNonFlying
+                                                              )
+                                                ]
+                           ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToATC"@en .
+
+
+###  http://www.evuas.net/evuas#CommToPF
+:CommToPF rdf:type owl:Class ;
+          rdfs:subClassOf :Communication ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isDeliveredTo ;
+                            owl:someValuesFrom :PilotFlying
+                          ] ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToPF"@en .
+
+
+###  http://www.evuas.net/evuas#CommToPNF
+:CommToPNF rdf:type owl:Class ;
+           rdfs:subClassOf :Communication ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isDeliveredTo ;
+                             owl:someValuesFrom :PilotNonFlying
+                           ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToPNF"@en .
+
+
+###  http://www.evuas.net/evuas#CommToRC
+:CommToRC rdf:type owl:Class ;
+          rdfs:subClassOf :Communication ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isDeliveredTo ;
+                            owl:someValuesFrom :RemoteCrew
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isPerformedBy ;
+                            owl:someValuesFrom [ rdf:type owl:Class ;
+                                                 owl:unionOf ( :ATCOfficer
+                                                               :FlightInstructor
+                                                             )
+                                               ]
+                          ] ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToRC"@en .
+
+
+###  http://www.evuas.net/evuas#Communication
+:Communication rdf:type owl:Class ;
+               rdfs:subClassOf :Activity ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Communication"@en .
+
+
+###  http://www.evuas.net/evuas#Component
+:Component rdf:type owl:Class ;
+           rdfs:subClassOf :Object ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Component"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentAvailable
+:ComponentAvailable rdf:type owl:Class ;
+                    rdfs:subClassOf :ComponentStatus ;
+                    owl:disjointWith :ComponentUnavailable ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentAvailable"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentFailure
+:ComponentFailure rdf:type owl:Class ;
+                  rdfs:subClassOf :FailureEvent ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailure"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentFailureAlarm
+:ComponentFailureAlarm rdf:type owl:Class ;
+                       rdfs:subClassOf :Alarm ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :isDisplayedOn ;
+                                         owl:someValuesFrom :RemotePilotConsole
+                                       ] ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureAlarm"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentFailureAwareness
+:ComponentFailureAwareness rdf:type owl:Class ;
+                           rdfs:subClassOf :FailureAwareness ;
+                           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentFailureTriggering
+:ComponentFailureTriggering rdf:type owl:Class ;
+                            rdfs:subClassOf :Activity ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :involves ;
+                                              owl:someValuesFrom :InstructorController
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :isPerformedBy ;
+                                              owl:someValuesFrom :FlightInstructor
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :triggers ;
+                                              owl:someValuesFrom :ComponentFailure
+                                            ] ;
+                            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureTriggering"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentRecovery
+:ComponentRecovery rdf:type owl:Class ;
+                   rdfs:subClassOf :RecoveryEvent ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecovery"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentRecoveryAwareness
+:ComponentRecoveryAwareness rdf:type owl:Class ;
+                            rdfs:subClassOf :RecoveryAwareness ;
+                            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecoveryAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentRecoveryTriggering
+:ComponentRecoveryTriggering rdf:type owl:Class ;
+                             rdfs:subClassOf :Activity ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :involves ;
+                                               owl:someValuesFrom :InstructorController
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :isPerformedBy ;
+                                               owl:someValuesFrom :FlightInstructor
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty :triggers ;
+                                               owl:someValuesFrom :ComponentRecovery
+                                             ] ;
+                             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecoveryTriggering"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentStatus
+:ComponentStatus rdf:type owl:Class ;
+                 rdfs:subClassOf :Situation ;
+                 <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentStatus"@en .
+
+
+###  http://www.evuas.net/evuas#ComponentUnavailable
+:ComponentUnavailable rdf:type owl:Class ;
+                      rdfs:subClassOf :ComponentStatus ;
+                      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentUnavailable"@en .
+
+
+###  http://www.evuas.net/evuas#CruisePhase
+:CruisePhase rdf:type owl:Class ;
+             rdfs:subClassOf :FlightPhase ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CruisePhase"@en .
+
+
+###  http://www.evuas.net/evuas#CruisePlan
+:CruisePlan rdf:type owl:Class ;
+            rdfs:subClassOf :Object ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :isPartOf ;
+                              owl:someValuesFrom :FlightPlan
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CruisePlan"@en .
+
+
+###  http://www.evuas.net/evuas#DescentChecklist
+:DescentChecklist rdf:type owl:Class ;
+                  rdfs:subClassOf :NormalProcedures ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "DescentChecklist"@en .
+
+
+###  http://www.evuas.net/evuas#DroneOperator
+:DroneOperator rdf:type owl:Class ;
+               rdfs:subClassOf :Agent ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "DroneOperator"@en .
+
+
+###  http://www.evuas.net/evuas#EmergencyProcedures
+:EmergencyProcedures rdf:type owl:Class ;
+                     rdfs:subClassOf :Checklist ;
+                     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "EmergencyProcedures"@en .
+
+
+###  http://www.evuas.net/evuas#Endurant
+:Endurant rdf:type owl:Class ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Endurant"@en .
+
+
+###  http://www.evuas.net/evuas#Event
+:Event rdf:type owl:Class ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Type whose instances are events."@en ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Event"@en .
+
+
+###  http://www.evuas.net/evuas#Examiner
+:Examiner rdf:type owl:Class ;
+          rdfs:subClassOf :Agent ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :examines ;
+                            owl:someValuesFrom :Pilot
+                          ] ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Examiner"@en .
+
+
+###  http://www.evuas.net/evuas#ExaminerCertificate
+:ExaminerCertificate rdf:type owl:Class ;
+                     rdfs:subClassOf :Certificate ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :issuedBy ;
+                                       owl:someValuesFrom :NAA
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :issuedTo ;
+                                       owl:someValuesFrom :Examiner
+                                     ] ;
+                     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ExaminerCertificate"@en .
+
+
+###  http://www.evuas.net/evuas#FICertificate
+:FICertificate rdf:type owl:Class ;
+               rdfs:subClassOf :Certificate ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :issuedBy ;
+                                 owl:someValuesFrom :NAA
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :issuedTo ;
+                                 owl:someValuesFrom :FlightInstructor
+                               ] ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FICertificate"@en .
+
+
+###  http://www.evuas.net/evuas#FailureAwareness
+:FailureAwareness rdf:type owl:Class ;
+                  rdfs:subClassOf :Awareness ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#FailureComm
+:FailureComm rdf:type owl:Class ;
+             rdfs:subClassOf :Communication ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :addresses ;
+                               owl:someValuesFrom :FailureEvent
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :bringsAbout ;
+                               owl:someValuesFrom :FailureAwareness
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureComm"@en .
+
+
+###  http://www.evuas.net/evuas#FailureCommToPF
+:FailureCommToPF rdf:type owl:Class ;
+                 rdfs:subClassOf :CommToPF ,
+                                 :FailureComm ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :isPerformedBy ;
+                                   owl:someValuesFrom :PilotNonFlying
+                                 ] ;
+                 <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureCommToPF"@en .
+
+
+###  http://www.evuas.net/evuas#FailureCommToPNF
+:FailureCommToPNF rdf:type owl:Class ;
+                  rdfs:subClassOf :CommToPNF ,
+                                  :FailureComm ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isPerformedBy ;
+                                    owl:someValuesFrom :PilotFlying
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureCommToPNF"@en .
+
+
+###  http://www.evuas.net/evuas#FailureEvent
+:FailureEvent rdf:type owl:Class ;
+              rdfs:subClassOf :Event ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureEvent"@en .
+
+
+###  http://www.evuas.net/evuas#Flight
+:Flight rdf:type owl:Class ;
+        rdfs:subClassOf :Object ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasArrivalSite ;
+                          owl:someValuesFrom :LandingSurface
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasDepartureSite ;
+                          owl:someValuesFrom :TakeOffSurface
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasUAVFlown ;
+                          owl:someValuesFrom :UAV
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :isExecutedBy ;
+                          owl:someValuesFrom :RemoteCrew
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :isFlightOf ;
+                          owl:someValuesFrom :Mission
+                        ] ;
+        <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Flight"@en .
+
+
+###  http://www.evuas.net/evuas#FlightInstructor
+:FlightInstructor rdf:type owl:Class ;
+                  rdfs:subClassOf :Agent ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :monitors ;
+                                    owl:someValuesFrom :Mission
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightInstructor"@en .
+
+
+###  http://www.evuas.net/evuas#FlightMode
+:FlightMode rdf:type owl:Class ;
+            rdfs:subClassOf :Aspect ,
+                            :Object ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :inheresIn ;
+                              owl:someValuesFrom :UAS
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightMode"@en .
+
+
+###  http://www.evuas.net/evuas#FlightModeActive
+:FlightModeActive rdf:type owl:Class ;
+                  rdfs:subClassOf :Situation ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isStateOf ;
+                                    owl:someValuesFrom :FlightMode
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeActive"@en .
+
+
+###  http://www.evuas.net/evuas#FlightModeRequest
+:FlightModeRequest rdf:type owl:Class ;
+                   rdfs:subClassOf :CommToPNF ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :involves ;
+                                     owl:someValuesFrom :FlightMode
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :isPerformedBy ;
+                                     owl:someValuesFrom :PilotFlying
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeRequest"@en .
+
+
+###  http://www.evuas.net/evuas#FlightModeSelection
+:FlightModeSelection rdf:type owl:Class ;
+                     rdfs:subClassOf :Activity ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :bringsAbout ;
+                                       owl:someValuesFrom :FlightModeActive
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :involves ;
+                                       owl:someValuesFrom :RemotePilotConsole
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :isPerformedBy ;
+                                       owl:someValuesFrom :PilotNonFlying
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :terminates ;
+                                       owl:someValuesFrom :FlightModeActive
+                                     ] ;
+                     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeSelection"@en .
+
+
+###  http://www.evuas.net/evuas#FlightPhase
+:FlightPhase rdf:type owl:Class ;
+             rdfs:subClassOf :Situation ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :isStateOf ;
+                               owl:someValuesFrom :Flight
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPhase"@en .
+
+
+###  http://www.evuas.net/evuas#FlightPhaseTransition
+:FlightPhaseTransition rdf:type owl:Class ;
+                       rdfs:subClassOf :Activity ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :bringsAbout ;
+                                         owl:someValuesFrom :FlightPhase
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :isPerformedBy ;
+                                         owl:someValuesFrom [ rdf:type owl:Class ;
+                                                              owl:unionOf ( :Autopilot
+                                                                            :RemoteCrew
+                                                                          )
+                                                            ]
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :terminates ;
+                                         owl:someValuesFrom :FlightPhase
+                                       ] ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPhaseTransition"@en .
+
+
+###  http://www.evuas.net/evuas#FlightPlan
+:FlightPlan rdf:type owl:Class ;
+            rdfs:subClassOf :Object ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty [ owl:inverseOf :hasPlannedRoute
+                                             ] ;
+                              owl:someValuesFrom :FlightPlan
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPlan"@en .
+
+
+###  http://www.evuas.net/evuas#GCS
+:GCS rdf:type owl:Class ;
+     rdfs:subClassOf :Object ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :isSubsystemOf ;
+                       owl:someValuesFrom :UAS
+                     ] ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Ground Control Station"@en ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GCS"@en .
+
+
+###  http://www.evuas.net/evuas#GNSS
+:GNSS rdf:type owl:Class ;
+      rdfs:subClassOf :Component ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :isComponentOf ;
+                        owl:someValuesFrom :UAV
+                      ] ;
+      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GNSS"@en .
+
+
+###  http://www.evuas.net/evuas#GPS
+:GPS rdf:type owl:Class ;
+     rdfs:subClassOf :GNSS ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :standsIn ;
+                       owl:someValuesFrom :GPSStatus
+                     ] ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPS"@en .
+
+
+###  http://www.evuas.net/evuas#GPSAvailable
+:GPSAvailable rdf:type owl:Class ;
+              rdfs:subClassOf :ComponentAvailable ,
+                              :GPSStatus ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :isStateOf ;
+                                owl:someValuesFrom :GPS
+                              ] ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSAvailable"@en .
+
+
+###  http://www.evuas.net/evuas#GPSFailChecklist
+:GPSFailChecklist rdf:type owl:Class ;
+                  rdfs:subClassOf :AbnormalProcedures ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailChecklist"@en .
+
+
+###  http://www.evuas.net/evuas#GPSFailure
+:GPSFailure rdf:type owl:Class ;
+            rdfs:subClassOf :ComponentFailure ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :bringsAbout ;
+                              owl:someValuesFrom :GPSUnavailable
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :terminates ;
+                              owl:someValuesFrom :GPSAvailable
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailure"@en .
+
+
+###  http://www.evuas.net/evuas#GPSFailureAwareness
+:GPSFailureAwareness rdf:type owl:Class ;
+                     rdfs:subClassOf :ComponentFailureAwareness ;
+                     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailureAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#GPSFailureTriggering
+:GPSFailureTriggering rdf:type owl:Class ;
+                      rdfs:subClassOf :ComponentFailureTriggering ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :triggers ;
+                                        owl:someValuesFrom :GPSFailure
+                                      ] ;
+                      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailureTriggering"@en .
+
+
+###  http://www.evuas.net/evuas#GPSRecovery
+:GPSRecovery rdf:type owl:Class ;
+             rdfs:subClassOf :ComponentRecovery ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :bringsAbout ;
+                               owl:someValuesFrom :GPSAvailable
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :extinguishes ;
+                               owl:someValuesFrom :NoGPSFix
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :terminates ;
+                               owl:someValuesFrom :GPSUnavailable
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecovery"@en .
+
+
+###  http://www.evuas.net/evuas#GPSRecoveryAwareness
+:GPSRecoveryAwareness rdf:type owl:Class ;
+                      rdfs:subClassOf :ComponentRecoveryAwareness ;
+                      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecoveryAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#GPSRecoveryTriggering
+:GPSRecoveryTriggering rdf:type owl:Class ;
+                       rdfs:subClassOf :ComponentRecoveryTriggering ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty :triggers ;
+                                         owl:someValuesFrom :GPSRecovery
+                                       ] ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecoveryTriggering"@en .
+
+
+###  http://www.evuas.net/evuas#GPSStatus
+:GPSStatus rdf:type owl:Class ;
+           rdfs:subClassOf :ComponentStatus ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :isStateOf ;
+                             owl:someValuesFrom :GPS
+                           ] ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSStatus"@en .
+
+
+###  http://www.evuas.net/evuas#GPSUnavailable
+:GPSUnavailable rdf:type owl:Class ;
+                rdfs:subClassOf :ComponentUnavailable ,
+                                :GPSStatus ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :isStateOf ;
+                                  owl:someValuesFrom :GPS
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSUnavailable"@en .
+
+
+###  http://www.evuas.net/evuas#InFlightBriefing
+:InFlightBriefing rdf:type owl:Class ;
+                  rdfs:subClassOf :Communication ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isPerformedBy ;
+                                    owl:someValuesFrom :RemoteCrew
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InFlightBriefing"@en .
+
+
+###  http://www.evuas.net/evuas#InstructorController
+:InstructorController rdf:type owl:Class ;
+                      rdfs:subClassOf :Object ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :isInvolvedIn ;
+                                        owl:someValuesFrom [ rdf:type owl:Class ;
+                                                             owl:unionOf ( :ComponentFailureTriggering
+                                                                           :ComponentRecoveryTriggering
+                                                                         )
+                                                           ]
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :isUsedBy ;
+                                        owl:someValuesFrom :FlightInstructor
+                                      ] ;
+                      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InstructorController"@en .
+
+
+###  http://www.evuas.net/evuas#InstructorMessage
+:InstructorMessage rdf:type owl:Class ;
+                   rdfs:subClassOf :Message ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :isSentBy ;
+                                     owl:someValuesFrom :FlightInstructor
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InstructorMessage"@en .
+
+
+###  http://www.evuas.net/evuas#LandingChecklist
+:LandingChecklist rdf:type owl:Class ;
+                  rdfs:subClassOf :NormalProcedures ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingChecklist"@en .
+
+
+###  http://www.evuas.net/evuas#LandingPhase
+:LandingPhase rdf:type owl:Class ;
+              rdfs:subClassOf :FlightPhase ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingPhase"@en .
+
+
+###  http://www.evuas.net/evuas#LandingPlan
+:LandingPlan rdf:type owl:Class ;
+             rdfs:subClassOf :Object ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :isPartOf ;
+                               owl:someValuesFrom :FlightPlan
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingPlan"@en .
+
+
+###  http://www.evuas.net/evuas#LandingSurface
+:LandingSurface rdf:type owl:Class ;
+                rdfs:subClassOf :Object ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasLocation ;
+                                  owl:someValuesFrom :PointLocation
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingSurface"@en .
+
+
+###  http://www.evuas.net/evuas#ManualMode
+:ManualMode rdf:type owl:Class ;
+            rdfs:subClassOf :FlightMode ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "\"In manual mode, drones are regulated all the time through a Remote Control (RC) usually known as telemetry, within Visual Line Of Sight (VLOS) and do not require GPS for guidance.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"@en ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ManualMode"@en .
+
+
+###  http://www.evuas.net/evuas#Message
+:Message rdf:type owl:Class ;
+         rdfs:subClassOf :Object ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Message"@en .
+
+
+###  http://www.evuas.net/evuas#MessageReading
+:MessageReading rdf:type owl:Class ;
+                rdfs:subClassOf :Reading ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :involves ;
+                                  owl:someValuesFrom :Message
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :isPerformedBy ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( :PilotFlying
+                                                                     :PilotNonFlying
+                                                                   )
+                                                     ]
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MessageReading"@en .
+
+
+###  http://www.evuas.net/evuas#Mission
+:Mission rdf:type owl:Class ;
+         rdfs:subClassOf :Object ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :isConductedBy ;
+                           owl:someValuesFrom :RemoteCrew
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :isMonitoredBy ;
+                           owl:someValuesFrom :FlightInstructor
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :isOperatedBy ;
+                           owl:someValuesFrom :DroneOperator
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :standsIn ;
+                           owl:someValuesFrom :MissionStatus
+                         ] ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Mission"@en .
+
+
+###  http://www.evuas.net/evuas#MissionAborted
+:MissionAborted rdf:type owl:Class ;
+                rdfs:subClassOf :MissionStatus ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionAborted"@en .
+
+
+###  http://www.evuas.net/evuas#MissionAbortion
+:MissionAbortion rdf:type owl:Class ;
+                 rdfs:subClassOf :MissionStatusAssessment ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :bringsAbout ;
+                                   owl:someValuesFrom :MissionAborted
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :terminates ;
+                                   owl:someValuesFrom [ rdf:type owl:Class ;
+                                                        owl:unionOf ( :CruisePhase
+                                                                      :LandingPhase
+                                                                      :TakeOffPhase
+                                                                    )
+                                                      ]
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :terminates ;
+                                   owl:someValuesFrom [ rdf:type owl:Class ;
+                                                        owl:unionOf ( :GPSAvailable
+                                                                      :GPSUnavailable
+                                                                    )
+                                                      ]
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :terminates ;
+                                   owl:someValuesFrom [ rdf:type owl:Class ;
+                                                        owl:unionOf ( :MissionOngoing
+                                                                      :MissionSuspended
+                                                                    )
+                                                      ]
+                                 ] ;
+                 <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionAbortion"@en .
+
+
+###  http://www.evuas.net/evuas#MissionBeingReplanned
+:MissionBeingReplanned rdf:type owl:Class ;
+                       rdfs:subClassOf :MissionStatus ;
+                       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionBeingReplanned"@en .
+
+
+###  http://www.evuas.net/evuas#MissionCancellation
+:MissionCancellation rdf:type owl:Class ;
+                     rdfs:subClassOf :MissionStatusAssessment ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :bringsAbout ;
+                                       owl:someValuesFrom :MissionCancelled
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :terminates ;
+                                       owl:someValuesFrom :MissionScheduled
+                                     ] ;
+                     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCancellation"@en .
+
+
+###  http://www.evuas.net/evuas#MissionCancelled
+:MissionCancelled rdf:type owl:Class ;
+                  rdfs:subClassOf :MissionStatus ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCancelled"@en .
+
+
+###  http://www.evuas.net/evuas#MissionCompleted
+:MissionCompleted rdf:type owl:Class ;
+                  rdfs:subClassOf :MissionStatus ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCompleted"@en .
+
+
+###  http://www.evuas.net/evuas#MissionCompletion
+:MissionCompletion rdf:type owl:Class ;
+                   rdfs:subClassOf :MissionStatusAssessment ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :MissionCompleted
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom :LandingPhase
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom :MissionOngoing
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom [ rdf:type owl:Class ;
+                                                          owl:unionOf ( :GPSAvailable
+                                                                        :GPSUnavailable
+                                                                      )
+                                                        ]
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCompletion"@en .
+
+
+###  http://www.evuas.net/evuas#MissionInitiation
+:MissionInitiation rdf:type owl:Class ;
+                   rdfs:subClassOf :MissionStatusAssessment ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :GPSAvailable
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :MissionOngoing
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom :MissionScheduled
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionInitiation"@en .
+
+
+###  http://www.evuas.net/evuas#MissionOngoing
+:MissionOngoing rdf:type owl:Class ;
+                rdfs:subClassOf :MissionStatus ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionOngoing"@en .
+
+
+###  http://www.evuas.net/evuas#MissionReplanning
+:MissionReplanning rdf:type owl:Class ;
+                   rdfs:subClassOf :MissionStatusAssessment ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :MissionBeingReplanned
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom [ rdf:type owl:Class ;
+                                                          owl:unionOf ( :MissionOngoing
+                                                                        :MissionSuspended
+                                                                      )
+                                                        ]
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionReplanning"@en .
+
+
+###  http://www.evuas.net/evuas#MissionResumption
+:MissionResumption rdf:type owl:Class ;
+                   rdfs:subClassOf :MissionStatusAssessment ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :MissionOngoing
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom [ rdf:type owl:Class ;
+                                                          owl:unionOf ( :MissionBeingReplanned
+                                                                        :MissionSuspended
+                                                                      )
+                                                        ]
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionResumption"@en .
+
+
+###  http://www.evuas.net/evuas#MissionScheduled
+:MissionScheduled rdf:type owl:Class ;
+                  rdfs:subClassOf :MissionStatus ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionScheduled"@en .
+
+
+###  http://www.evuas.net/evuas#MissionStatus
+:MissionStatus rdf:type owl:Class ;
+               rdfs:subClassOf :Situation ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :isStateOf ;
+                                 owl:someValuesFrom :Mission
+                               ] ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionStatus"@en .
+
+
+###  http://www.evuas.net/evuas#MissionStatusAssessment
+:MissionStatusAssessment rdf:type owl:Class ;
+                         rdfs:subClassOf :Activity ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :isPerformedBy ;
+                                           owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                owl:unionOf ( :AuthorizedDroneSchool
+                                                                              :FlightInstructor
+                                                                              :RemoteCrew
+                                                                            )
+                                                              ]
+                                         ] ;
+                         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionStatusAssessment"@en .
+
+
+###  http://www.evuas.net/evuas#MissionSuspended
+:MissionSuspended rdf:type owl:Class ;
+                  rdfs:subClassOf :MissionStatus ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionSuspended"@en .
+
+
+###  http://www.evuas.net/evuas#MissionSuspension
+:MissionSuspension rdf:type owl:Class ;
+                   rdfs:subClassOf :MissionStatusAssessment ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :bringsAbout ;
+                                     owl:someValuesFrom :MissionSuspended
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :terminates ;
+                                     owl:someValuesFrom :MissionOngoing
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionSuspension"@en .
+
+
+###  http://www.evuas.net/evuas#MissionTask
+:MissionTask rdf:type owl:Class ;
+             rdfs:subClassOf :Object ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :isExecutedBy ;
+                               owl:someValuesFrom :RemoteCrew
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :standsIn ;
+                               owl:someValuesFrom :TaskStatus
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionTask"@en .
+
+
+###  http://www.evuas.net/evuas#NAA
+:NAA rdf:type owl:Class ;
+     rdfs:subClassOf :Agent ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "National Aviation Authority"@en ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NAA"@en .
+
+
+###  http://www.evuas.net/evuas#NoGPSFix
+:NoGPSFix rdf:type owl:Class ;
+          rdfs:subClassOf :ComponentFailureAlarm ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isGeneratedIn ;
+                            owl:someValuesFrom :GPSFailure
+                          ] ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NoGPSFix"@en .
+
+
+###  http://www.evuas.net/evuas#NormalProcedures
+:NormalProcedures rdf:type owl:Class ;
+                  rdfs:subClassOf :Checklist ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NormalProcedures"@en .
+
+
+###  http://www.evuas.net/evuas#Object
+:Object rdf:type owl:Class ;
+        rdfs:subClassOf :Endurant ;
+        <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Kind identifying any physical object."@en ;
+        <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Object"@en .
+
+
+###  http://www.evuas.net/evuas#Pilot
+:Pilot rdf:type owl:Class ;
+       rdfs:subClassOf :Agent ;
+       <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Pilot"@en .
+
+
+###  http://www.evuas.net/evuas#PilotFlying
+:PilotFlying rdf:type owl:Class ;
+             rdfs:subClassOf :Pilot ;
+             owl:disjointWith :PilotNonFlying ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PilotFlying"@en .
+
+
+###  http://www.evuas.net/evuas#PilotLicence
+:PilotLicence rdf:type owl:Class ;
+              rdfs:subClassOf :Relator ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :issuedBy ;
+                                owl:someValuesFrom :NAA
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :issuedTo ;
+                                owl:someValuesFrom :Pilot
+                              ] .
+
+
+###  http://www.evuas.net/evuas#PilotNonFlying
+:PilotNonFlying rdf:type owl:Class ;
+                rdfs:subClassOf :Pilot ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PilotNonFlying"@en .
+
+
+###  http://www.evuas.net/evuas#PointLocation
+:PointLocation rdf:type owl:Class ;
+               rdfs:subClassOf :Object ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PointLocation"@en .
+
+
+###  http://www.evuas.net/evuas#PreFlightBriefing
+:PreFlightBriefing rdf:type owl:Class ;
+                   rdfs:subClassOf :CommToRC ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :isDeliveredTo ;
+                                     owl:someValuesFrom :RemoteCrew
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :isPerformedBy ;
+                                     owl:someValuesFrom :TheoreticalKnowledgeInstructor
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PreFlightBriefing"@en .
+
+
+###  http://www.evuas.net/evuas#PreFlightChecklist
+:PreFlightChecklist rdf:type owl:Class ;
+                    rdfs:subClassOf :NormalProcedures ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PreFlightChecklist"@en .
+
+
+###  http://www.evuas.net/evuas#Reading
+:Reading rdf:type owl:Class ;
+         rdfs:subClassOf :Activity ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Reading"@en .
+
+
+###  http://www.evuas.net/evuas#RecoveryAwareness
+:RecoveryAwareness rdf:type owl:Class ;
+                   rdfs:subClassOf :Awareness ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryAwareness"@en .
+
+
+###  http://www.evuas.net/evuas#RecoveryComm
+:RecoveryComm rdf:type owl:Class ;
+              rdfs:subClassOf :Communication ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :addresses ;
+                                owl:someValuesFrom :RecoveryEvent
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :bringsAbout ;
+                                owl:someValuesFrom :RecoveryAwareness
+                              ] ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryComm"@en .
+
+
+###  http://www.evuas.net/evuas#RecoveryCommToPF
+:RecoveryCommToPF rdf:type owl:Class ;
+                  rdfs:subClassOf :CommToPF ,
+                                  :RecoveryComm ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isPerformedBy ;
+                                    owl:someValuesFrom :PilotNonFlying
+                                  ] ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryCommToPF"@en .
+
+
+###  http://www.evuas.net/evuas#RecoveryCommToPNF
+:RecoveryCommToPNF rdf:type owl:Class ;
+                   rdfs:subClassOf :CommToPNF ,
+                                   :RecoveryComm ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :isPerformedBy ;
+                                     owl:someValuesFrom :PilotFlying
+                                   ] ;
+                   <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryCommToPNF"@en .
+
+
+###  http://www.evuas.net/evuas#RecoveryEvent
+:RecoveryEvent rdf:type owl:Class ;
+               rdfs:subClassOf :Event ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryEvent"@en .
+
+
+###  http://www.evuas.net/evuas#Relator
+:Relator rdf:type owl:Class ;
+         rdfs:subClassOf :Endurant ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Relator"@en .
+
+
+###  http://www.evuas.net/evuas#RemoteCrew
+:RemoteCrew rdf:type owl:Class ;
+            rdfs:subClassOf :Agent ,
+                            [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :hasMember ;
+                                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                     owl:onClass :PilotFlying
+                                                   ]
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :hasMember ;
+                                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                     owl:onClass :PilotNonFlying
+                                                   ]
+                                                 ) ;
+                              rdf:type owl:Class
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RemoteCrew"@en .
+
+
+###  http://www.evuas.net/evuas#RemotePilotConsole
+:RemotePilotConsole rdf:type owl:Class ;
+                    rdfs:subClassOf :Component ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :isComponentOf ;
+                                      owl:someValuesFrom :GCS
+                                    ] ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :isUsedBy ;
+                                      owl:someValuesFrom :Pilot
+                                    ] ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RemotePilotConsole"@en .
+
+
+###  http://www.evuas.net/evuas#SemiAutonomousMode
+:SemiAutonomousMode rdf:type owl:Class ;
+                    rdfs:subClassOf :FlightMode ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "\"Drones in semi-autonomous assisted mode are governed by a ground operator, with assistance from the autopilot, constituting various sensors including GPS.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"@en ;
+                    <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "SemiAutonomousMode"@en .
+
+
+###  http://www.evuas.net/evuas#Situation
+:Situation rdf:type owl:Class ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Loan frome gUFO. In EvUAS, an Activity or an Event brings about a Situation and terminates another Situation. A Situation has duration in time which can be deducted from the time instants defining the time interval in which the Activity or the Event takes place."@en ;
+           <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Situation"@en .
+
+
+###  http://www.evuas.net/evuas#TKICertificate
+:TKICertificate rdf:type owl:Class ;
+                rdfs:subClassOf :Certificate ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :issuedBy ;
+                                  owl:someValuesFrom :NAA
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :issuedTo ;
+                                  owl:someValuesFrom :TheoreticalKnowledgeInstructor
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TKICertificate"@en .
+
+
+###  http://www.evuas.net/evuas#TakeOffChecklist
+:TakeOffChecklist rdf:type owl:Class ;
+                  rdfs:subClassOf :NormalProcedures ;
+                  <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffChecklist"@en .
+
+
+###  http://www.evuas.net/evuas#TakeOffPhase
+:TakeOffPhase rdf:type owl:Class ;
+              rdfs:subClassOf :FlightPhase ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffPhase"@en .
+
+
+###  http://www.evuas.net/evuas#TakeOffPlan
+:TakeOffPlan rdf:type owl:Class ;
+             rdfs:subClassOf :Object ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :isPartOf ;
+                               owl:someValuesFrom :FlightPlan
+                             ] ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffPlan"@en .
+
+
+###  http://www.evuas.net/evuas#TakeOffSurface
+:TakeOffSurface rdf:type owl:Class ;
+                rdfs:subClassOf :Object ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasLocation ;
+                                  owl:someValuesFrom :PointLocation
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffSurface"@en .
+
+
+###  http://www.evuas.net/evuas#TaskAborted
+:TaskAborted rdf:type owl:Class ;
+             rdfs:subClassOf :TaskStatus ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskAborted"@en .
+
+
+###  http://www.evuas.net/evuas#TaskAbortion
+:TaskAbortion rdf:type owl:Class ;
+              rdfs:subClassOf :TaskStatusAssessment ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :bringsAbout ;
+                                owl:someValuesFrom :TaskAborted
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :terminates ;
+                                owl:someValuesFrom [ rdf:type owl:Class ;
+                                                     owl:unionOf ( :TaskOngoing
+                                                                   :TaskSuspended
+                                                                 )
+                                                   ]
+                              ] ;
+              <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskAbortion"@en .
+
+
+###  http://www.evuas.net/evuas#TaskCompleted
+:TaskCompleted rdf:type owl:Class ;
+               rdfs:subClassOf :TaskStatus ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskCompleted"@en .
+
+
+###  http://www.evuas.net/evuas#TaskCompletion
+:TaskCompletion rdf:type owl:Class ;
+                rdfs:subClassOf :TaskStatusAssessment ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :bringsAbout ;
+                                  owl:someValuesFrom :TaskCompleted
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :terminates ;
+                                  owl:someValuesFrom :TaskOngoing
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskCompletion"@en .
+
+
+###  http://www.evuas.net/evuas#TaskInitiation
+:TaskInitiation rdf:type owl:Class ;
+                rdfs:subClassOf :TaskStatusAssessment ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :bringsAbout ;
+                                  owl:someValuesFrom :TaskOngoing
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskInitiation"@en .
+
+
+###  http://www.evuas.net/evuas#TaskOngoing
+:TaskOngoing rdf:type owl:Class ;
+             rdfs:subClassOf :TaskStatus ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskOngoing"@en .
+
+
+###  http://www.evuas.net/evuas#TaskResumption
+:TaskResumption rdf:type owl:Class ;
+                rdfs:subClassOf :TaskStatusAssessment ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :bringsAbout ;
+                                  owl:someValuesFrom :TaskOngoing
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :terminates ;
+                                  owl:someValuesFrom :TaskSuspended
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskResumption"@en .
+
+
+###  http://www.evuas.net/evuas#TaskStatus
+:TaskStatus rdf:type owl:Class ;
+            rdfs:subClassOf :Situation ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :isStateOf ;
+                              owl:someValuesFrom :MissionTask
+                            ] ;
+            <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskStatus"@en .
+
+
+###  http://www.evuas.net/evuas#TaskStatusAssessment
+:TaskStatusAssessment rdf:type owl:Class ;
+                      rdfs:subClassOf :Activity ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :isPerformedBy ;
+                                        owl:someValuesFrom [ rdf:type owl:Class ;
+                                                             owl:unionOf ( :Autopilot
+                                                                           :RemoteCrew
+                                                                         )
+                                                           ]
+                                      ] ;
+                      <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskStatusAssessment"@en .
+
+
+###  http://www.evuas.net/evuas#TaskSuspended
+:TaskSuspended rdf:type owl:Class ;
+               rdfs:subClassOf :TaskStatus ;
+               <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskSuspended"@en .
+
+
+###  http://www.evuas.net/evuas#TaskSuspension
+:TaskSuspension rdf:type owl:Class ;
+                rdfs:subClassOf :TaskStatusAssessment ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :bringsAbout ;
+                                  owl:someValuesFrom :TaskSuspended
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :terminates ;
+                                  owl:someValuesFrom :TaskOngoing
+                                ] ;
+                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskSuspension"@en .
+
+
+###  http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor
+:TheoreticalKnowledgeInstructor rdf:type owl:Class ;
+                                rdfs:subClassOf :Agent ;
+                                <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TheoreticalKnowledgeInstructor"@en .
+
+
+###  http://www.evuas.net/evuas#UAS
+:UAS rdf:type owl:Class ;
+     rdfs:subClassOf :Object ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :isUASOf ;
+                       owl:someValuesFrom :Mission
+                     ] ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAS"@en .
+
+
+###  http://www.evuas.net/evuas#UAV
+:UAV rdf:type owl:Class ;
+     rdfs:subClassOf :Object ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :isSubsystemOf ;
+                       owl:someValuesFrom :UAS
+                     ] ;
+     <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAV"@en .
+
+
+###  http://www.evuas.net/evuas#UAVModel
+:UAVModel rdf:type owl:Class ;
+          rdfs:subClassOf :Endurant ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isUAVModelOf ;
+                            owl:someValuesFrom :UAV
+                          ] ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Subkind of of gufo:Kind UAV."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> ;
+          <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAVModel"@en .
+
+
+###  http://www.evuas.net/evuas#UAVType
+:UAVType rdf:type owl:Class ;
+         rdfs:subClassOf :Endurant ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :isUAVTypeOf ;
+                           owl:someValuesFrom :UAV
+                         ] ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Subkind of of gufo:Kind UAV."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> ;
+         <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAVType"@en .
+
+
+###  http://www.evuas.net/evuasw3.org/2006/time#Interval
+<http://www.evuas.net/evuasw3.org/2006/time#Interval> rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.evuas.net/evuas#ACRO
+:ACRO rdf:type owl:NamedIndividual ,
+               :SemiAutonomousMode ;
+      :needsGPS "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#AUTO
+:AUTO rdf:type owl:NamedIndividual ,
+               :AutonomousMode ;
+      :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#AUTOLAND
+:AUTOLAND rdf:type owl:NamedIndividual ,
+                   :AutonomousMode ;
+          :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#CIRCLE
+:CIRCLE rdf:type owl:NamedIndividual ,
+                 :AutonomousMode ;
+        :needsGPS "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#CRUISE
+:CRUISE rdf:type owl:NamedIndividual ,
+                 :AutonomousMode ;
+        :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#FBWA
+:FBWA rdf:type owl:NamedIndividual ,
+               :SemiAutonomousMode ;
+      :needsGPS "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#FBWB
+:FBWB rdf:type owl:NamedIndividual ,
+               :SemiAutonomousMode ;
+      :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#FixedWingDrone
+:FixedWingDrone rdf:type owl:NamedIndividual ,
+                         :UAVType .
+
+
+###  http://www.evuas.net/evuas#GUIDED
+:GUIDED rdf:type owl:NamedIndividual ,
+                 :AutonomousMode ;
+        :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#HybridDrone
+:HybridDrone rdf:type owl:NamedIndividual ,
+                      :UAVType ;
+             <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An evuas:UAVType that allows both configurations of fixed and rotary wings."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+
+
+###  http://www.evuas.net/evuas#LOITER
+:LOITER rdf:type owl:NamedIndividual ,
+                 :AutonomousMode ;
+        :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#MANUAL
+:MANUAL rdf:type owl:NamedIndividual ,
+                 :ManualMode ;
+        :needsGPS "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#MultirotorDrone
+:MultirotorDrone rdf:type owl:NamedIndividual ,
+                          :UAVType .
+
+
+###  http://www.evuas.net/evuas#RTL
+:RTL rdf:type owl:NamedIndividual ,
+              :AutonomousMode ;
+     :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#STABILIZE
+:STABILIZE rdf:type owl:NamedIndividual ,
+                    :SemiAutonomousMode ;
+           :needsGPS "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+###  http://www.evuas.net/evuas#TAKEOFF
+:TAKEOFF rdf:type owl:NamedIndividual ,
+                  :AutonomousMode ;
+         :needsGPS "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Endurant
+                :Event
+                :Situation
+              )
+] .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

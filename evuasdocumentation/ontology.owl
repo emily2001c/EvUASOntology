@@ -1,0 +1,3531 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.evuas.net/evuas#"
+     xml:base="http://www.evuas.net/evuas"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:evuas="http://www.evuas.net/evuas#"
+     xmlns:rdf-schema="http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.evuas.net/evuas"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2001/XMLSchema#float -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer"/>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2001/XMLSchema#string -->
+
+
+    <rdfs:Datatype rdf:about="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuas#addresses -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#addresses">
+        <rdf-schema:label xml:lang="en">addresses</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#bringsAbout -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#bringsAbout">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Event"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdf-schema:comment xml:lang="en">Based on gufo:broughtAbout. Identifies the Situation that is brough about by Event</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">bringsAbout</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#conducts -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#conducts">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isConductedBy"/>
+        <rdf-schema:label xml:lang="en">conducts</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#examines -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#examines">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isExaminedBy"/>
+        <rdf-schema:label xml:lang="en">examines</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#extinguishes -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#extinguishes">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isExtinguishedIn"/>
+        <rdf-schema:label xml:lang="en">extinguishes</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#generates -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#generates">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isGeneratedIn"/>
+        <rdf-schema:label xml:lang="en">generates</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasActualRoute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasActualRoute">
+        <rdfs:subPropertyOf rdf:resource="http://www.evuas.net/evuas#hasFlightRoute"/>
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isActualFlightRouteOf"/>
+        <rdf-schema:label xml:lang="en">hasActualRoute</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasArrivalSite -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasArrivalSite">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Flight"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#TakeOffSurface"/>
+        <rdf-schema:label xml:lang="en">hasArrivalSite</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasDepartureSite -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasDepartureSite">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Flight"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#LandingSurface"/>
+        <rdf-schema:label xml:lang="en">hasDepartureSite</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasFlightRoute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasFlightRoute">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Flight"/>
+        <rdf-schema:label xml:lang="en">hasFlightRoute</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasLocation -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasLocation">
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+        <rdf-schema:label xml:lang="en">hasLocation</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasMember -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasMember">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isMemberOf"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <rdf-schema:label xml:lang="en">hasMember</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasPlannedRoute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasPlannedRoute">
+        <rdfs:subPropertyOf rdf:resource="http://www.evuas.net/evuas#hasFlightRoute"/>
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isPlannedRouteOf"/>
+        <rdf-schema:label xml:lang="en">hasPlannedRoute</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasTask -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasTask">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isTaskOf"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#MissionTask"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Mission"/>
+        <rdf-schema:label xml:lang="en">hasTask</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasUAVFlown -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasUAVFlown">
+        <rdf-schema:label xml:lang="en">hasUAVFlown</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasUAVModel -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasUAVModel">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isUAVModelOf"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#UAV"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#UAVModel"/>
+        <rdf-schema:label xml:lang="en">hasUAVModel</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasUAVType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#hasUAVType">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isUAVTypeOf"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#UAV"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#UAVType"/>
+        <rdf-schema:label xml:lang="en">hasUAVType</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#holdsThrough -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#holdsThrough">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2006/time#Interval"/>
+        <rdf-schema:label xml:lang="en">holdsThrough</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#inheresIn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#inheresIn">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Aspect"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.evuas.net/evuas#Endurant"/>
+                    <rdf:Description rdf:about="http://www.evuas.net/evuas#Event"/>
+                    <rdf:Description rdf:about="http://www.evuas.net/evuas#Situation"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdf-schema:label xml:lang="en">inheresIn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#involves -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#involves">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#isInvolvedIn"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">involves</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isActualFlightRouteOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isActualFlightRouteOf">
+        <rdf-schema:label xml:lang="en">isActualFlightRouteOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isComponentOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isComponentOf">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Component"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#UAV"/>
+        <rdf-schema:label xml:lang="en">isComponentOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isConductedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isConductedBy">
+        <rdf-schema:label xml:lang="en">isConductedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isDeliveredTo -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isDeliveredTo">
+        <rdf-schema:label xml:lang="en">isDeliveredTo</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isDisplayedOn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isDisplayedOn">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#ComponentFailureAlarm"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#RemotePilotConsole"/>
+        <rdf-schema:label xml:lang="en">isDisplayedOn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isEmployeeOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isEmployeeOf">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Examiner"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#AuthorizedDroneSchool"/>
+        <rdf-schema:label xml:lang="en">isEmployeeOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isExaminedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isExaminedBy">
+        <rdf-schema:label xml:lang="en">isExaminedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isExecutedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isExecutedBy">
+        <rdf-schema:label xml:lang="en">isExecutedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isExtinguishedIn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isExtinguishedIn">
+        <rdf-schema:label xml:lang="en">isExtinguishedIn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isFlightOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isFlightOf">
+        <rdf-schema:label xml:lang="en">isFlightOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isGeneratedIn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isGeneratedIn">
+        <rdf-schema:comment rdf:datatype="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">An adaptation of gufo:wasCreatedIn.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">isGeneratedIn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isInvolvedIn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isInvolvedIn">
+        <rdf-schema:label xml:lang="en">isInvolvedIn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isMemberOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isMemberOf">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+        <rdf-schema:label xml:lang="en">isMemberOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isMonitoredBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isMonitoredBy">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#monitors"/>
+        <rdf-schema:label xml:lang="en">isMonitoredBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isOperatedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isOperatedBy">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#operates"/>
+        <rdf-schema:label xml:lang="en">isOperatedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isPartOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isPartOf">
+        <rdf-schema:label xml:lang="en">isPartOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isPerformedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isPerformedBy">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#performs"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:label xml:lang="en">isPerformedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isPlannedRouteOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isPlannedRouteOf">
+        <rdf-schema:label xml:lang="en">isPlannedRouteOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isSentBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isSentBy">
+        <rdf-schema:label xml:lang="en">isSentBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isStateOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isStateOf">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#standsIn"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdf-schema:label xml:lang="en">isStateOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isSubsystemOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isSubsystemOf">
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#UAS"/>
+        <rdf-schema:comment xml:lang="en">A variation of gufo:isComponentOf, inspired from ATMONTO; UAV and GCS are subsystems of system UAS.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">isSubsystemOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isTaskOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isTaskOf">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#MissionTask"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Mission"/>
+        <rdf-schema:label xml:lang="en">isTaskOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isUASOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isUASOf">
+        <rdf-schema:label xml:lang="en">isUASOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isUAVModelOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isUAVModelOf">
+        <rdf-schema:label xml:lang="en">isUAVModelOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isUAVTypeOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isUAVTypeOf">
+        <rdf-schema:label xml:lang="en">isUAVTypeOf</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#isUsedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#isUsedBy">
+        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#uses"/>
+        <rdf-schema:label xml:lang="en">isUsedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#issuedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#issuedBy">
+        <rdf-schema:label xml:lang="en">issuedBy</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#issuedTo -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#issuedTo">
+        <rdf-schema:label xml:lang="en">issuedTo</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#monitors -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#monitors">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Mission"/>
+        <rdf-schema:label xml:lang="en">monitors</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#operates -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#operates">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#DroneOperator"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Mission"/>
+        <rdf-schema:label xml:lang="en">operates</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#performs -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#performs">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdf-schema:label xml:lang="en">performs</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#standsIn -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#standsIn">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdf-schema:label xml:lang="en">standsIn</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#terminates -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#terminates">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Event"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdf-schema:label xml:lang="en">terminates</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#triggers -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#triggers">
+        <rdf-schema:label xml:lang="en">triggers</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#uses -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.evuas.net/evuas#uses">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">uses</rdf-schema:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasAltitude -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasAltitude">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"/>
+        <rdf-schema:label xml:lang="en">hasAltitude</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasAuthorizationID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasAuthorizationID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#ADSAuthorization"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasAuthorizationID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasCertificateID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasCertificateID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Certificate"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasCertificateID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasCountry -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasCountry">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#NAA"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasCountry</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasCrewID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasCrewID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasCrewID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasDescription">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#MissionTask"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasDescription</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasExpiryDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasExpiryDate">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Relator"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"/>
+        <rdf-schema:label xml:lang="en">hasExpiryDate</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasFlightHours -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasFlightHours">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer"/>
+        <rdf-schema:label xml:lang="en">hasFlightHours</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasFlightID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasFlightID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Flight"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasFlightID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasGCSID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasGCSID">
+        <rdf-schema:label xml:lang="en">hasGCSID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasIssueDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasIssueDate">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Relator"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"/>
+        <rdf-schema:label xml:lang="en">hasIssueDate</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasLatitude -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasLatitude">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"/>
+        <rdf-schema:label xml:lang="en">hasLatitude</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasLicenceID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasLicenceID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#PilotLicence"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasLicenceID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasLongitude -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasLongitude">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#float"/>
+        <rdf-schema:label xml:lang="en">hasLongitude</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasMessage -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasMessage">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#ComponentFailureAlarm"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasMessage</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasMissionID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasMissionID">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Mission"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasMissionID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasModeName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasModeName">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasModeName</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasName">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#AuthorizedDroneSchool"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Examiner"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#NAA"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasName</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasRegistrationNumber -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasRegistrationNumber">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#UAV"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasRegistrationNumber</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasText -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasText">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Message"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasText</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasTimeStamp -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasTimeStamp">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Message"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime"/>
+        <rdf-schema:label xml:lang="en">hasTimeStamp</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasTopic -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasTopic">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#string"/>
+        <rdf-schema:label xml:lang="en">hasTopic</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#hasUASID -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#hasUASID">
+        <rdf-schema:label xml:lang="en">hasUASID</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.evuas.net/evuas#needsGPS -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.evuas.net/evuas#needsGPS">
+        <rdfs:domain rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+        <rdfs:range rdf:resource="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean"/>
+        <rdf-schema:label xml:lang="en">needsGPS</rdf-schema:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuas#ADSAuthorization -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ADSAuthorization">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Relator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NAA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#AuthorizedDroneSchool"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.evuas.net/evuas#Certificate"/>
+        <owl:disjointWith rdf:resource="http://www.evuas.net/evuas#PilotLicence"/>
+        <rdf-schema:label xml:lang="en">ADSAuthorization</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ATCOfficer -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ATCOfficer">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:label xml:lang="en">ATCOfficer</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AbnormalProcedures -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#AbnormalProcedures">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Checklist"/>
+        <rdf-schema:label xml:lang="en">AbnormalProcedures</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Activity -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Activity">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Event"/>
+        <rdf-schema:comment xml:lang="en">An evuas:Event led by at least one evuas:Agent with the optional purpose of bringing about a situation.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Activity</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ActualFlightRoute -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ActualFlightRoute">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#hasActualRoute"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#ActualFlightRoute"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:comment xml:lang="en">From ATMONTO, atm:ActualFlightRoute
+
+&quot;A flight trajectory, i.e., a sequence of track points (atm:AircraftTrackPoint), as determined by  flight track surveillance data.&quot;</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">ActualFlightRoute</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Agent -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Agent">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:comment rdf:datatype="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">Any Object that performs an Activity.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Agent</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Alarm -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Alarm">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">Alarm</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AlarmVisualization -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#AlarmVisualization">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Reading"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Alarm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotFlying"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotNonFlying"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">AlarmVisualization</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Aspect -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Aspect">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdf-schema:label xml:lang="en">Aspect</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AuthorizedDroneSchool -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#AuthorizedDroneSchool">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#DroneOperator"/>
+        <rdf-schema:label xml:lang="en">AuthorizedDroneSchool</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AutonomousMode -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#AutonomousMode">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+        <rdf-schema:comment xml:lang="en">&quot;In autonomous mode, the on-board Autopilot is provided with a flight plan [...]. After this mode is activated the ground controller cannot (or is not required to) intervene for the control.&quot;
+
+(Khan et al. &quot;On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions&quot;, 2021)</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">AutonomousMode</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Autopilot -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Autopilot">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Component"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isComponentOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">Autopilot</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Awareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Awareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:comment xml:lang="en">Represents the gufo:Situation of the remote crew&apos;s cognitive state in response to an event.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Awareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Certificate -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Certificate">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Relator"/>
+        <rdf-schema:label xml:lang="en">Certificate</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Checklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Checklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">Checklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ChecklistReading -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ChecklistReading">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPF"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Reading"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Checklist"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ChecklistReading</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ChecklistRequest -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ChecklistRequest">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPNF"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Checklist"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ChecklistRequest</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CommToATC -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CommToATC">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#ATCOfficer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotFlying"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotNonFlying"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">CommToATC</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CommToPF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CommToPF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">CommToPF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CommToPNF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CommToPNF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">CommToPNF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CommToRC -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CommToRC">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#ATCOfficer"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#FlightInstructor"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">CommToRC</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Communication -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Communication">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdf-schema:label xml:lang="en">Communication</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Component -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Component">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">Component</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentAvailable -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentAvailable">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentStatus"/>
+        <owl:disjointWith rdf:resource="http://www.evuas.net/evuas#ComponentUnavailable"/>
+        <rdf-schema:label xml:lang="en">ComponentAvailable</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentFailure -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentFailure">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FailureEvent"/>
+        <rdf-schema:label xml:lang="en">ComponentFailure</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentFailureAlarm -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentFailureAlarm">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Alarm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDisplayedOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemotePilotConsole"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ComponentFailureAlarm</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentFailureAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentFailureAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FailureAwareness"/>
+        <rdf-schema:label xml:lang="en">ComponentFailureAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentFailureTriggering -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentFailureTriggering">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#InstructorController"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#triggers"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#ComponentFailure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ComponentFailureTriggering</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentRecovery -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentRecovery">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#RecoveryEvent"/>
+        <rdf-schema:label xml:lang="en">ComponentRecovery</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentRecoveryAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentRecoveryAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#RecoveryAwareness"/>
+        <rdf-schema:label xml:lang="en">ComponentRecoveryAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentRecoveryTriggering -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentRecoveryTriggering">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#InstructorController"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#triggers"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#ComponentRecovery"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ComponentRecoveryTriggering</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentStatus -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentStatus">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdf-schema:label xml:lang="en">ComponentStatus</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ComponentUnavailable -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ComponentUnavailable">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentStatus"/>
+        <rdf-schema:label xml:lang="en">ComponentUnavailable</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CruisePhase -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CruisePhase">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightPhase"/>
+        <rdf-schema:label xml:lang="en">CruisePhase</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CruisePlan -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#CruisePlan">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPlan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">CruisePlan</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#DescentChecklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#DescentChecklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#NormalProcedures"/>
+        <rdf-schema:label xml:lang="en">DescentChecklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#DroneOperator -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#DroneOperator">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:label xml:lang="en">DroneOperator</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#EmergencyProcedures -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#EmergencyProcedures">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Checklist"/>
+        <rdf-schema:label xml:lang="en">EmergencyProcedures</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Endurant -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Endurant">
+        <rdf-schema:label xml:lang="en">Endurant</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Event -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Event">
+        <rdf-schema:comment xml:lang="en">A gufo:Type whose instances are events.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Event</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Examiner -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Examiner">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#examines"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">Examiner</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ExaminerCertificate -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ExaminerCertificate">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Certificate"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NAA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Examiner"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">ExaminerCertificate</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FICertificate -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FICertificate">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Certificate"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NAA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FICertificate</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FailureAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FailureAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Awareness"/>
+        <rdf-schema:label xml:lang="en">FailureAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FailureComm -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FailureComm">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#addresses"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FailureEvent"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FailureAwareness"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FailureComm</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FailureCommToPF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FailureCommToPF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPF"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FailureComm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FailureCommToPF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FailureCommToPNF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FailureCommToPNF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPNF"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FailureComm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FailureCommToPNF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FailureEvent -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FailureEvent">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Event"/>
+        <rdf-schema:label xml:lang="en">FailureEvent</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Flight -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Flight">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasArrivalSite"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#LandingSurface"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasDepartureSite"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TakeOffSurface"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasUAVFlown"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isExecutedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isFlightOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Mission"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">Flight</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightInstructor -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightInstructor">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#monitors"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Mission"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightInstructor</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightMode -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightMode">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Aspect"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#inheresIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightMode</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightModeActive -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightModeActive">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightModeActive</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightModeRequest -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightModeRequest">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPNF"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightModeRequest</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightModeSelection -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightModeSelection">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightModeActive"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemotePilotConsole"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightModeActive"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightModeSelection</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightPhase -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightPhase">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Flight"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightPhase</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightPhaseTransition -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightPhaseTransition">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#Autopilot"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#RemoteCrew"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightPhaseTransition</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FlightPlan -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#FlightPlan">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://www.evuas.net/evuas#hasPlannedRoute"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPlan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">FlightPlan</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GCS -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GCS">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isSubsystemOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:comment xml:lang="en">Ground Control Station</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">GCS</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GNSS -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GNSS">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Component"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isComponentOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GNSS</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPS -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPS">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#GNSS"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#standsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPS</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSAvailable -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSAvailable">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentAvailable"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#GPSStatus"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSAvailable</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSFailChecklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSFailChecklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#AbnormalProcedures"/>
+        <rdf-schema:label xml:lang="en">GPSFailChecklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSFailure -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSFailure">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentFailure"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSUnavailable"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSAvailable"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSFailure</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSFailureAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSFailureAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentFailureAwareness"/>
+        <rdf-schema:label xml:lang="en">GPSFailureAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSFailureTriggering -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSFailureTriggering">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentFailureTriggering"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#triggers"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSFailure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSFailureTriggering</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSRecovery -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSRecovery">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentRecovery"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSAvailable"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#extinguishes"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NoGPSFix"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSUnavailable"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSRecovery</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSRecoveryAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSRecoveryAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentRecoveryAwareness"/>
+        <rdf-schema:label xml:lang="en">GPSRecoveryAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSRecoveryTriggering -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSRecoveryTriggering">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentRecoveryTriggering"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#triggers"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSRecovery"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSRecoveryTriggering</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSStatus -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSStatus">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentStatus"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSStatus</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GPSUnavailable -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#GPSUnavailable">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentUnavailable"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#GPSStatus"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">GPSUnavailable</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#InFlightBriefing -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#InFlightBriefing">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">InFlightBriefing</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#InstructorController -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#InstructorController">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isInvolvedIn"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#ComponentFailureTriggering"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#ComponentRecoveryTriggering"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isUsedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">InstructorController</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#InstructorMessage -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#InstructorMessage">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Message"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isSentBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">InstructorMessage</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#LandingChecklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#LandingChecklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#NormalProcedures"/>
+        <rdf-schema:label xml:lang="en">LandingChecklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#LandingPhase -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#LandingPhase">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightPhase"/>
+        <rdf-schema:label xml:lang="en">LandingPhase</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#LandingPlan -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#LandingPlan">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPlan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">LandingPlan</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#LandingSurface -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#LandingSurface">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasLocation"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">LandingSurface</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#ManualMode -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#ManualMode">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+        <rdf-schema:comment xml:lang="en">&quot;In manual mode, drones are regulated all the time through a Remote Control (RC) usually known as telemetry, within Visual Line Of Sight (VLOS) and do not require GPS for guidance.&quot; (Khan et al. &quot;On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions&quot;, 2021)</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">ManualMode</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Message -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Message">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">Message</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MessageReading -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MessageReading">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Reading"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#involves"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Message"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotFlying"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#PilotNonFlying"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MessageReading</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Mission -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Mission">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isConductedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isMonitoredBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isOperatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#DroneOperator"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#standsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">Mission</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionAborted -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionAborted">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionAborted</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionAbortion -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionAbortion">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionAborted"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#CruisePhase"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#LandingPhase"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#TakeOffPhase"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#GPSAvailable"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#GPSUnavailable"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionOngoing"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionSuspended"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionAbortion</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionBeingReplanned -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionBeingReplanned">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionBeingReplanned</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionCancellation -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionCancellation">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionCancelled"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionScheduled"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionCancellation</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionCancelled -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionCancelled">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionCancelled</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionCompleted -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionCompleted">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionCompleted</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionCompletion -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionCompletion">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionCompleted"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#LandingPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#GPSAvailable"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#GPSUnavailable"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionCompletion</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionInitiation -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionInitiation">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSAvailable"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionScheduled"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionInitiation</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionOngoing -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionOngoing">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionOngoing</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionReplanning -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionReplanning">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionBeingReplanned"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionOngoing"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionSuspended"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionReplanning</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionResumption -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionResumption">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionBeingReplanned"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#MissionSuspended"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionResumption</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionScheduled -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionScheduled">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionScheduled</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionStatus -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionStatus">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Mission"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionStatus</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionStatusAssessment -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionStatusAssessment">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#AuthorizedDroneSchool"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#FlightInstructor"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#RemoteCrew"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionStatusAssessment</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionSuspended -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionSuspended">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatus"/>
+        <rdf-schema:label xml:lang="en">MissionSuspended</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionSuspension -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionSuspension">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#MissionStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionSuspended"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionSuspension</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MissionTask -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#MissionTask">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isExecutedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#standsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">MissionTask</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#NAA -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#NAA">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:comment xml:lang="en">National Aviation Authority</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">NAA</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#NoGPSFix -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#NoGPSFix">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#ComponentFailureAlarm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isGeneratedIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GPSFailure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">NoGPSFix</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#NormalProcedures -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#NormalProcedures">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Checklist"/>
+        <rdf-schema:label xml:lang="en">NormalProcedures</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Object -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Object">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdf-schema:comment xml:lang="en">A gufo:Kind identifying any physical object.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Object</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Pilot -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Pilot">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:label xml:lang="en">Pilot</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PilotFlying -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PilotFlying">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <owl:disjointWith rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+        <rdf-schema:label xml:lang="en">PilotFlying</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PilotLicence -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PilotLicence">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Relator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NAA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PilotNonFlying -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PilotNonFlying">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+        <rdf-schema:label xml:lang="en">PilotNonFlying</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PointLocation -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PointLocation">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdf-schema:label xml:lang="en">PointLocation</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PreFlightBriefing -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PreFlightBriefing">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToRC"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isDeliveredTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RemoteCrew"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">PreFlightBriefing</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#PreFlightChecklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#PreFlightChecklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#NormalProcedures"/>
+        <rdf-schema:label xml:lang="en">PreFlightChecklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Reading -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Reading">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdf-schema:label xml:lang="en">Reading</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RecoveryAwareness -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RecoveryAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Awareness"/>
+        <rdf-schema:label xml:lang="en">RecoveryAwareness</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RecoveryComm -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RecoveryComm">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Communication"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#addresses"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RecoveryEvent"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#RecoveryAwareness"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">RecoveryComm</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RecoveryCommToPF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RecoveryCommToPF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPF"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#RecoveryComm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">RecoveryCommToPF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RecoveryCommToPNF -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RecoveryCommToPNF">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#CommToPNF"/>
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#RecoveryComm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">RecoveryCommToPNF</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RecoveryEvent -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RecoveryEvent">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Event"/>
+        <rdf-schema:label xml:lang="en">RecoveryEvent</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Relator -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Relator">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdf-schema:label xml:lang="en">Relator</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RemoteCrew -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RemoteCrew">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasMember"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.evuas.net/evuas#PilotFlying"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasMember"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.evuas.net/evuas#PilotNonFlying"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">RemoteCrew</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RemotePilotConsole -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#RemotePilotConsole">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Component"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isComponentOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#GCS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isUsedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Pilot"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">RemotePilotConsole</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#SemiAutonomousMode -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#SemiAutonomousMode">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightMode"/>
+        <rdf-schema:comment xml:lang="en">&quot;Drones in semi-autonomous assisted mode are governed by a ground operator, with assistance from the autopilot, constituting various sensors including GPS.&quot; (Khan et al. &quot;On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions&quot;, 2021)</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">SemiAutonomousMode</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#Situation -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#Situation">
+        <rdf-schema:comment xml:lang="en">Loan frome gUFO. In EvUAS, an Activity or an Event brings about a Situation and terminates another Situation. A Situation has duration in time which can be deducted from the time instants defining the time interval in which the Activity or the Event takes place.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">Situation</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TKICertificate -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TKICertificate">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Certificate"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#NAA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#issuedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TKICertificate</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TakeOffChecklist -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TakeOffChecklist">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#NormalProcedures"/>
+        <rdf-schema:label xml:lang="en">TakeOffChecklist</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TakeOffPhase -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TakeOffPhase">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#FlightPhase"/>
+        <rdf-schema:label xml:lang="en">TakeOffPhase</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TakeOffPlan -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TakeOffPlan">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#FlightPlan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TakeOffPlan</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TakeOffSurface -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TakeOffSurface">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#hasLocation"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#PointLocation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TakeOffSurface</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskAborted -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskAborted">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatus"/>
+        <rdf-schema:label xml:lang="en">TaskAborted</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskAbortion -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskAbortion">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskAborted"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#TaskOngoing"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#TaskSuspended"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskAbortion</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskCompleted -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskCompleted">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatus"/>
+        <rdf-schema:label xml:lang="en">TaskCompleted</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskCompletion -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskCompletion">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskCompleted"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskCompletion</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskInitiation -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskInitiation">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskInitiation</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskOngoing -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskOngoing">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatus"/>
+        <rdf-schema:label xml:lang="en">TaskOngoing</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskResumption -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskResumption">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskSuspended"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskResumption</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskStatus -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskStatus">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isStateOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#MissionTask"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskStatus</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskStatusAssessment -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskStatusAssessment">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Activity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isPerformedBy"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#Autopilot"/>
+                            <rdf:Description rdf:about="http://www.evuas.net/evuas#RemoteCrew"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskStatusAssessment</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskSuspended -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskSuspended">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatus"/>
+        <rdf-schema:label xml:lang="en">TaskSuspended</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TaskSuspension -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TaskSuspension">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#TaskStatusAssessment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#bringsAbout"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskSuspended"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#terminates"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#TaskOngoing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">TaskSuspension</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Agent"/>
+        <rdf-schema:label xml:lang="en">TheoreticalKnowledgeInstructor</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#UAS -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#UAS">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isUASOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#Mission"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">UAS</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#UAV -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#UAV">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isSubsystemOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:label xml:lang="en">UAV</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#UAVModel -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#UAVModel">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isUAVModelOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:comment rdf:datatype="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">A gufo:Subkind of of gufo:Kind UAV.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">UAVModel</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuas#UAVType -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuas#UAVType">
+        <rdfs:subClassOf rdf:resource="http://www.evuas.net/evuas#Endurant"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.evuas.net/evuas#isUAVTypeOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.evuas.net/evuas#UAV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdf-schema:comment rdf:datatype="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">A gufo:Subkind of of gufo:Kind UAV.</rdf-schema:comment>
+        <rdf-schema:label xml:lang="en">UAVType</rdf-schema:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.evuas.net/evuasw3.org/2006/time#Interval -->
+
+
+    <owl:Class rdf:about="http://www.evuas.net/evuasw3.org/2006/time#Interval"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.evuas.net/evuas#ACRO -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#ACRO">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#SemiAutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">false</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AUTO -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#AUTO">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#AUTOLAND -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#AUTOLAND">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CIRCLE -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#CIRCLE">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">false</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#CRUISE -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#CRUISE">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FBWA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#FBWA">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#SemiAutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">false</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FBWB -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#FBWB">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#SemiAutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#FixedWingDrone -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#FixedWingDrone">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#UAVType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#GUIDED -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#GUIDED">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#HybridDrone -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#HybridDrone">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#UAVType"/>
+        <rdf-schema:comment rdf:datatype="http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">An evuas:UAVType that allows both configurations of fixed and rotary wings.</rdf-schema:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#LOITER -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#LOITER">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MANUAL -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#MANUAL">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#ManualMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">false</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#MultirotorDrone -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#MultirotorDrone">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#UAVType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#RTL -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#RTL">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#STABILIZE -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#STABILIZE">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#SemiAutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">false</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.evuas.net/evuas#TAKEOFF -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.evuas.net/evuas#TAKEOFF">
+        <rdf:type rdf:resource="http://www.evuas.net/evuas#AutonomousMode"/>
+        <needsGPS rdf:datatype="http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean">true</needsGPS>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.evuas.net/evuas#Endurant"/>
+            <rdf:Description rdf:about="http://www.evuas.net/evuas#Event"/>
+            <rdf:Description rdf:about="http://www.evuas.net/evuas#Situation"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

@@ -1,0 +1,2031 @@
+<http://www.evuas.net/evuas> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment
+<http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label
+<http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral
+<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# http://www.evuas.net/evuasw3.org/2001/XMLSchema#float
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# http://www.evuas.net/evuasw3.org/2001/XMLSchema#string
+<http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuas#addresses
+<http://www.evuas.net/evuas#addresses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#addresses> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "addresses"@en .
+# 
+# http://www.evuas.net/evuas#bringsAbout
+<http://www.evuas.net/evuas#bringsAbout> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#bringsAbout> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Event> .
+<http://www.evuas.net/evuas#bringsAbout> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#bringsAbout> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Based on gufo:broughtAbout. Identifies the Situation that is brough about by Event"@en .
+<http://www.evuas.net/evuas#bringsAbout> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "bringsAbout"@en .
+# 
+# http://www.evuas.net/evuas#conducts
+<http://www.evuas.net/evuas#conducts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#conducts> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isConductedBy> .
+<http://www.evuas.net/evuas#conducts> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "conducts"@en .
+# 
+# http://www.evuas.net/evuas#examines
+<http://www.evuas.net/evuas#examines> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#examines> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isExaminedBy> .
+<http://www.evuas.net/evuas#examines> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "examines"@en .
+# 
+# http://www.evuas.net/evuas#extinguishes
+<http://www.evuas.net/evuas#extinguishes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#extinguishes> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isExtinguishedIn> .
+<http://www.evuas.net/evuas#extinguishes> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "extinguishes"@en .
+# 
+# http://www.evuas.net/evuas#generates
+<http://www.evuas.net/evuas#generates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#generates> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isGeneratedIn> .
+<http://www.evuas.net/evuas#generates> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "generates"@en .
+# 
+# http://www.evuas.net/evuas#hasActualRoute
+<http://www.evuas.net/evuas#hasActualRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasActualRoute> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.evuas.net/evuas#hasFlightRoute> .
+<http://www.evuas.net/evuas#hasActualRoute> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isActualFlightRouteOf> .
+<http://www.evuas.net/evuas#hasActualRoute> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasActualRoute"@en .
+# 
+# http://www.evuas.net/evuas#hasArrivalSite
+<http://www.evuas.net/evuas#hasArrivalSite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasArrivalSite> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Flight> .
+<http://www.evuas.net/evuas#hasArrivalSite> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#TakeOffSurface> .
+<http://www.evuas.net/evuas#hasArrivalSite> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasArrivalSite"@en .
+# 
+# http://www.evuas.net/evuas#hasDepartureSite
+<http://www.evuas.net/evuas#hasDepartureSite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasDepartureSite> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Flight> .
+<http://www.evuas.net/evuas#hasDepartureSite> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#LandingSurface> .
+<http://www.evuas.net/evuas#hasDepartureSite> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasDepartureSite"@en .
+# 
+# http://www.evuas.net/evuas#hasFlightRoute
+<http://www.evuas.net/evuas#hasFlightRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasFlightRoute> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Flight> .
+<http://www.evuas.net/evuas#hasFlightRoute> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightRoute"@en .
+# 
+# http://www.evuas.net/evuas#hasLocation
+<http://www.evuas.net/evuas#hasLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasLocation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#PointLocation> .
+<http://www.evuas.net/evuas#hasLocation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLocation"@en .
+# 
+# http://www.evuas.net/evuas#hasMember
+<http://www.evuas.net/evuas#hasMember> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasMember> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isMemberOf> .
+<http://www.evuas.net/evuas#hasMember> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#RemoteCrew> .
+<http://www.evuas.net/evuas#hasMember> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#hasMember> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMember"@en .
+# 
+# http://www.evuas.net/evuas#hasPlannedRoute
+<http://www.evuas.net/evuas#hasPlannedRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasPlannedRoute> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.evuas.net/evuas#hasFlightRoute> .
+<http://www.evuas.net/evuas#hasPlannedRoute> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isPlannedRouteOf> .
+<http://www.evuas.net/evuas#hasPlannedRoute> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasPlannedRoute"@en .
+# 
+# http://www.evuas.net/evuas#hasTask
+<http://www.evuas.net/evuas#hasTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasTask> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isTaskOf> .
+<http://www.evuas.net/evuas#hasTask> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#MissionTask> .
+<http://www.evuas.net/evuas#hasTask> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Mission> .
+<http://www.evuas.net/evuas#hasTask> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTask"@en .
+# 
+# http://www.evuas.net/evuas#hasUAVFlown
+<http://www.evuas.net/evuas#hasUAVFlown> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasUAVFlown> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVFlown"@en .
+# 
+# http://www.evuas.net/evuas#hasUAVModel
+<http://www.evuas.net/evuas#hasUAVModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasUAVModel> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isUAVModelOf> .
+<http://www.evuas.net/evuas#hasUAVModel> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#UAV> .
+<http://www.evuas.net/evuas#hasUAVModel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#UAVModel> .
+<http://www.evuas.net/evuas#hasUAVModel> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVModel"@en .
+# 
+# http://www.evuas.net/evuas#hasUAVType
+<http://www.evuas.net/evuas#hasUAVType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#hasUAVType> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isUAVTypeOf> .
+<http://www.evuas.net/evuas#hasUAVType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#UAV> .
+<http://www.evuas.net/evuas#hasUAVType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#UAVType> .
+<http://www.evuas.net/evuas#hasUAVType> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUAVType"@en .
+# 
+# http://www.evuas.net/evuas#holdsThrough
+<http://www.evuas.net/evuas#holdsThrough> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#holdsThrough> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#holdsThrough> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2006/time#Interval> .
+<http://www.evuas.net/evuas#holdsThrough> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "holdsThrough"@en .
+# 
+# http://www.evuas.net/evuas#inheresIn
+<http://www.evuas.net/evuas#inheresIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#inheresIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Aspect> .
+<http://www.evuas.net/evuas#inheresIn> <http://www.w3.org/2000/01/rdf-schema#range> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#unionOf> _:genid4 .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid3 .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid2 .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Situation> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Event> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Endurant> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#inheresIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "inheresIn"@en .
+# 
+# http://www.evuas.net/evuas#involves
+<http://www.evuas.net/evuas#involves> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#involves> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#isInvolvedIn> .
+<http://www.evuas.net/evuas#involves> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#involves> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#involves> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "involves"@en .
+# 
+# http://www.evuas.net/evuas#isActualFlightRouteOf
+<http://www.evuas.net/evuas#isActualFlightRouteOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isActualFlightRouteOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isActualFlightRouteOf"@en .
+# 
+# http://www.evuas.net/evuas#isComponentOf
+<http://www.evuas.net/evuas#isComponentOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isComponentOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Component> .
+<http://www.evuas.net/evuas#isComponentOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#UAV> .
+<http://www.evuas.net/evuas#isComponentOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isComponentOf"@en .
+# 
+# http://www.evuas.net/evuas#isConductedBy
+<http://www.evuas.net/evuas#isConductedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isConductedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isConductedBy"@en .
+# 
+# http://www.evuas.net/evuas#isDeliveredTo
+<http://www.evuas.net/evuas#isDeliveredTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isDeliveredTo> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isDeliveredTo"@en .
+# 
+# http://www.evuas.net/evuas#isDisplayedOn
+<http://www.evuas.net/evuas#isDisplayedOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isDisplayedOn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#ComponentFailureAlarm> .
+<http://www.evuas.net/evuas#isDisplayedOn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#RemotePilotConsole> .
+<http://www.evuas.net/evuas#isDisplayedOn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isDisplayedOn"@en .
+# 
+# http://www.evuas.net/evuas#isEmployeeOf
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Examiner> .
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#FlightInstructor> .
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> .
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#AuthorizedDroneSchool> .
+<http://www.evuas.net/evuas#isEmployeeOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isEmployeeOf"@en .
+# 
+# http://www.evuas.net/evuas#isExaminedBy
+<http://www.evuas.net/evuas#isExaminedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isExaminedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExaminedBy"@en .
+# 
+# http://www.evuas.net/evuas#isExecutedBy
+<http://www.evuas.net/evuas#isExecutedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isExecutedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExecutedBy"@en .
+# 
+# http://www.evuas.net/evuas#isExtinguishedIn
+<http://www.evuas.net/evuas#isExtinguishedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isExtinguishedIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isExtinguishedIn"@en .
+# 
+# http://www.evuas.net/evuas#isFlightOf
+<http://www.evuas.net/evuas#isFlightOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isFlightOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isFlightOf"@en .
+# 
+# http://www.evuas.net/evuas#isGeneratedIn
+<http://www.evuas.net/evuas#isGeneratedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isGeneratedIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An adaptation of gufo:wasCreatedIn."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+<http://www.evuas.net/evuas#isGeneratedIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isGeneratedIn"@en .
+# 
+# http://www.evuas.net/evuas#isInvolvedIn
+<http://www.evuas.net/evuas#isInvolvedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isInvolvedIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isInvolvedIn"@en .
+# 
+# http://www.evuas.net/evuas#isMemberOf
+<http://www.evuas.net/evuas#isMemberOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isMemberOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#isMemberOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#RemoteCrew> .
+<http://www.evuas.net/evuas#isMemberOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isMemberOf"@en .
+# 
+# http://www.evuas.net/evuas#isMonitoredBy
+<http://www.evuas.net/evuas#isMonitoredBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isMonitoredBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#monitors> .
+<http://www.evuas.net/evuas#isMonitoredBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isMonitoredBy"@en .
+# 
+# http://www.evuas.net/evuas#isOperatedBy
+<http://www.evuas.net/evuas#isOperatedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isOperatedBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#operates> .
+<http://www.evuas.net/evuas#isOperatedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isOperatedBy"@en .
+# 
+# http://www.evuas.net/evuas#isPartOf
+<http://www.evuas.net/evuas#isPartOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isPartOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPartOf"@en .
+# 
+# http://www.evuas.net/evuas#isPerformedBy
+<http://www.evuas.net/evuas#isPerformedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isPerformedBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#performs> .
+<http://www.evuas.net/evuas#isPerformedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#isPerformedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#isPerformedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPerformedBy"@en .
+# 
+# http://www.evuas.net/evuas#isPlannedRouteOf
+<http://www.evuas.net/evuas#isPlannedRouteOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isPlannedRouteOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isPlannedRouteOf"@en .
+# 
+# http://www.evuas.net/evuas#isSentBy
+<http://www.evuas.net/evuas#isSentBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isSentBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isSentBy"@en .
+# 
+# http://www.evuas.net/evuas#isStateOf
+<http://www.evuas.net/evuas#isStateOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isStateOf> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#standsIn> .
+<http://www.evuas.net/evuas#isStateOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#isStateOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#isStateOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isStateOf"@en .
+# 
+# http://www.evuas.net/evuas#isSubsystemOf
+<http://www.evuas.net/evuas#isSubsystemOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isSubsystemOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#UAS> .
+<http://www.evuas.net/evuas#isSubsystemOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A variation of gufo:isComponentOf, inspired from ATMONTO; UAV and GCS are subsystems of system UAS."@en .
+<http://www.evuas.net/evuas#isSubsystemOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isSubsystemOf"@en .
+# 
+# http://www.evuas.net/evuas#isTaskOf
+<http://www.evuas.net/evuas#isTaskOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isTaskOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#MissionTask> .
+<http://www.evuas.net/evuas#isTaskOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Mission> .
+<http://www.evuas.net/evuas#isTaskOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isTaskOf"@en .
+# 
+# http://www.evuas.net/evuas#isUASOf
+<http://www.evuas.net/evuas#isUASOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isUASOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUASOf"@en .
+# 
+# http://www.evuas.net/evuas#isUAVModelOf
+<http://www.evuas.net/evuas#isUAVModelOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isUAVModelOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUAVModelOf"@en .
+# 
+# http://www.evuas.net/evuas#isUAVTypeOf
+<http://www.evuas.net/evuas#isUAVTypeOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isUAVTypeOf> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUAVTypeOf"@en .
+# 
+# http://www.evuas.net/evuas#isUsedBy
+<http://www.evuas.net/evuas#isUsedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#isUsedBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#uses> .
+<http://www.evuas.net/evuas#isUsedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "isUsedBy"@en .
+# 
+# http://www.evuas.net/evuas#issuedBy
+<http://www.evuas.net/evuas#issuedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#issuedBy> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "issuedBy"@en .
+# 
+# http://www.evuas.net/evuas#issuedTo
+<http://www.evuas.net/evuas#issuedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#issuedTo> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "issuedTo"@en .
+# 
+# http://www.evuas.net/evuas#monitors
+<http://www.evuas.net/evuas#monitors> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#monitors> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#FlightInstructor> .
+<http://www.evuas.net/evuas#monitors> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Mission> .
+<http://www.evuas.net/evuas#monitors> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "monitors"@en .
+# 
+# http://www.evuas.net/evuas#operates
+<http://www.evuas.net/evuas#operates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#operates> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#DroneOperator> .
+<http://www.evuas.net/evuas#operates> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Mission> .
+<http://www.evuas.net/evuas#operates> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "operates"@en .
+# 
+# http://www.evuas.net/evuas#performs
+<http://www.evuas.net/evuas#performs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#performs> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#performs> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#performs> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "performs"@en .
+# 
+# http://www.evuas.net/evuas#standsIn
+<http://www.evuas.net/evuas#standsIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#standsIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#standsIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#standsIn> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "standsIn"@en .
+# 
+# http://www.evuas.net/evuas#terminates
+<http://www.evuas.net/evuas#terminates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#terminates> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Event> .
+<http://www.evuas.net/evuas#terminates> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#terminates> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "terminates"@en .
+# 
+# http://www.evuas.net/evuas#triggers
+<http://www.evuas.net/evuas#triggers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#triggers> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "triggers"@en .
+# 
+# http://www.evuas.net/evuas#uses
+<http://www.evuas.net/evuas#uses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.evuas.net/evuas#uses> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#uses> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#uses> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "uses"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuas#hasAltitude
+<http://www.evuas.net/evuas#hasAltitude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasAltitude> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#PointLocation> .
+<http://www.evuas.net/evuas#hasAltitude> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> .
+<http://www.evuas.net/evuas#hasAltitude> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasAltitude"@en .
+# 
+# http://www.evuas.net/evuas#hasAuthorizationID
+<http://www.evuas.net/evuas#hasAuthorizationID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasAuthorizationID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#ADSAuthorization> .
+<http://www.evuas.net/evuas#hasAuthorizationID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasAuthorizationID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasAuthorizationID"@en .
+# 
+# http://www.evuas.net/evuas#hasCertificateID
+<http://www.evuas.net/evuas#hasCertificateID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasCertificateID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Certificate> .
+<http://www.evuas.net/evuas#hasCertificateID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasCertificateID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCertificateID"@en .
+# 
+# http://www.evuas.net/evuas#hasCountry
+<http://www.evuas.net/evuas#hasCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#NAA> .
+<http://www.evuas.net/evuas#hasCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasCountry> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCountry"@en .
+# 
+# http://www.evuas.net/evuas#hasCrewID
+<http://www.evuas.net/evuas#hasCrewID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasCrewID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#RemoteCrew> .
+<http://www.evuas.net/evuas#hasCrewID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasCrewID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasCrewID"@en .
+# 
+# http://www.evuas.net/evuas#hasDescription
+<http://www.evuas.net/evuas#hasDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#MissionTask> .
+<http://www.evuas.net/evuas#hasDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasDescription> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasDescription"@en .
+# 
+# http://www.evuas.net/evuas#hasExpiryDate
+<http://www.evuas.net/evuas#hasExpiryDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasExpiryDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Relator> .
+<http://www.evuas.net/evuas#hasExpiryDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> .
+<http://www.evuas.net/evuas#hasExpiryDate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasExpiryDate"@en .
+# 
+# http://www.evuas.net/evuas#hasFlightHours
+<http://www.evuas.net/evuas#hasFlightHours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasFlightHours> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#hasFlightHours> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#integer> .
+<http://www.evuas.net/evuas#hasFlightHours> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightHours"@en .
+# 
+# http://www.evuas.net/evuas#hasFlightID
+<http://www.evuas.net/evuas#hasFlightID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasFlightID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Flight> .
+<http://www.evuas.net/evuas#hasFlightID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasFlightID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasFlightID"@en .
+# 
+# http://www.evuas.net/evuas#hasGCSID
+<http://www.evuas.net/evuas#hasGCSID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasGCSID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasGCSID"@en .
+# 
+# http://www.evuas.net/evuas#hasIssueDate
+<http://www.evuas.net/evuas#hasIssueDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasIssueDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Relator> .
+<http://www.evuas.net/evuas#hasIssueDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> .
+<http://www.evuas.net/evuas#hasIssueDate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasIssueDate"@en .
+# 
+# http://www.evuas.net/evuas#hasLatitude
+<http://www.evuas.net/evuas#hasLatitude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasLatitude> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#PointLocation> .
+<http://www.evuas.net/evuas#hasLatitude> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> .
+<http://www.evuas.net/evuas#hasLatitude> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLatitude"@en .
+# 
+# http://www.evuas.net/evuas#hasLicenceID
+<http://www.evuas.net/evuas#hasLicenceID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasLicenceID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#PilotLicence> .
+<http://www.evuas.net/evuas#hasLicenceID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasLicenceID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLicenceID"@en .
+# 
+# http://www.evuas.net/evuas#hasLongitude
+<http://www.evuas.net/evuas#hasLongitude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasLongitude> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#PointLocation> .
+<http://www.evuas.net/evuas#hasLongitude> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#float> .
+<http://www.evuas.net/evuas#hasLongitude> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasLongitude"@en .
+# 
+# http://www.evuas.net/evuas#hasMessage
+<http://www.evuas.net/evuas#hasMessage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasMessage> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#ComponentFailureAlarm> .
+<http://www.evuas.net/evuas#hasMessage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasMessage> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMessage"@en .
+# 
+# http://www.evuas.net/evuas#hasMissionID
+<http://www.evuas.net/evuas#hasMissionID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasMissionID> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Mission> .
+<http://www.evuas.net/evuas#hasMissionID> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasMissionID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasMissionID"@en .
+# 
+# http://www.evuas.net/evuas#hasModeName
+<http://www.evuas.net/evuas#hasModeName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasModeName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#FlightMode> .
+<http://www.evuas.net/evuas#hasModeName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasModeName> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasModeName"@en .
+# 
+# http://www.evuas.net/evuas#hasName
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#AuthorizedDroneSchool> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Examiner> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#FlightInstructor> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#NAA> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> .
+<http://www.evuas.net/evuas#hasName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasName> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasName"@en .
+# 
+# http://www.evuas.net/evuas#hasRegistrationNumber
+<http://www.evuas.net/evuas#hasRegistrationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasRegistrationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#UAV> .
+<http://www.evuas.net/evuas#hasRegistrationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasRegistrationNumber> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasRegistrationNumber"@en .
+# 
+# http://www.evuas.net/evuas#hasText
+<http://www.evuas.net/evuas#hasText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Message> .
+<http://www.evuas.net/evuas#hasText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasText> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasText"@en .
+# 
+# http://www.evuas.net/evuas#hasTimeStamp
+<http://www.evuas.net/evuas#hasTimeStamp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasTimeStamp> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Message> .
+<http://www.evuas.net/evuas#hasTimeStamp> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#dateTime> .
+<http://www.evuas.net/evuas#hasTimeStamp> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTimeStamp"@en .
+# 
+# http://www.evuas.net/evuas#hasTopic
+<http://www.evuas.net/evuas#hasTopic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasTopic> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#hasTopic> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#string> .
+<http://www.evuas.net/evuas#hasTopic> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasTopic"@en .
+# 
+# http://www.evuas.net/evuas#hasUASID
+<http://www.evuas.net/evuas#hasUASID> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#hasUASID> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "hasUASID"@en .
+# 
+# http://www.evuas.net/evuas#needsGPS
+<http://www.evuas.net/evuas#needsGPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.evuas.net/evuas#needsGPS> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.evuas.net/evuas#FlightMode> .
+<http://www.evuas.net/evuas#needsGPS> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+<http://www.evuas.net/evuas#needsGPS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "needsGPS"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuas#ADSAuthorization
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Relator> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NAA> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedBy> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#AuthorizedDroneSchool> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedTo> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.evuas.net/evuas#Certificate> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.evuas.net/evuas#PilotLicence> .
+<http://www.evuas.net/evuas#ADSAuthorization> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ADSAuthorization"@en .
+# 
+# http://www.evuas.net/evuas#ATCOfficer
+<http://www.evuas.net/evuas#ATCOfficer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ATCOfficer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#ATCOfficer> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ATCOfficer"@en .
+# 
+# http://www.evuas.net/evuas#AbnormalProcedures
+<http://www.evuas.net/evuas#AbnormalProcedures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#AbnormalProcedures> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Checklist> .
+<http://www.evuas.net/evuas#AbnormalProcedures> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AbnormalProcedures"@en .
+# 
+# http://www.evuas.net/evuas#Activity
+<http://www.evuas.net/evuas#Activity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Activity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Event> .
+<http://www.evuas.net/evuas#Activity> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An evuas:Event led by at least one evuas:Agent with the optional purpose of bringing about a situation."@en .
+<http://www.evuas.net/evuas#Activity> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Activity"@en .
+# 
+# http://www.evuas.net/evuas#ActualFlightRoute
+<http://www.evuas.net/evuas#ActualFlightRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ActualFlightRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#ActualFlightRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#ActualFlightRoute> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#hasActualRoute> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ActualFlightRoute> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "From ATMONTO, atm:ActualFlightRoute\n\n\"A flight trajectory, i.e., a sequence of track points (atm:AircraftTrackPoint), as determined by  flight track surveillance data.\""@en .
+<http://www.evuas.net/evuas#ActualFlightRoute> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ActualFlightRoute"@en .
+# 
+# http://www.evuas.net/evuas#Agent
+<http://www.evuas.net/evuas#Agent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Agent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Agent> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Any Object that performs an Activity."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+<http://www.evuas.net/evuas#Agent> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Agent"@en .
+# 
+# http://www.evuas.net/evuas#Alarm
+<http://www.evuas.net/evuas#Alarm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Alarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Alarm> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Alarm"@en .
+# 
+# http://www.evuas.net/evuas#AlarmVisualization
+<http://www.evuas.net/evuas#AlarmVisualization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#AlarmVisualization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Reading> .
+<http://www.evuas.net/evuas#AlarmVisualization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Alarm> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#AlarmVisualization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
+_:genid10 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#unionOf> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#AlarmVisualization> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AlarmVisualization"@en .
+# 
+# http://www.evuas.net/evuas#Aspect
+<http://www.evuas.net/evuas#Aspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Aspect> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#Aspect> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Aspect"@en .
+# 
+# http://www.evuas.net/evuas#AuthorizedDroneSchool
+<http://www.evuas.net/evuas#AuthorizedDroneSchool> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#AuthorizedDroneSchool> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#DroneOperator> .
+<http://www.evuas.net/evuas#AuthorizedDroneSchool> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AuthorizedDroneSchool"@en .
+# 
+# http://www.evuas.net/evuas#AutonomousMode
+<http://www.evuas.net/evuas#AutonomousMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#AutonomousMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightMode> .
+<http://www.evuas.net/evuas#AutonomousMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "\"In autonomous mode, the on-board Autopilot is provided with a flight plan [...]. After this mode is activated the ground controller cannot (or is not required to) intervene for the control.\"\n\n(Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"@en .
+<http://www.evuas.net/evuas#AutonomousMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "AutonomousMode"@en .
+# 
+# http://www.evuas.net/evuas#Autopilot
+<http://www.evuas.net/evuas#Autopilot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Autopilot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#Autopilot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Component> .
+<http://www.evuas.net/evuas#Autopilot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid14 .
+_:genid14 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAV> .
+_:genid14 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isComponentOf> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Autopilot> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Autopilot"@en .
+# 
+# http://www.evuas.net/evuas#Awareness
+<http://www.evuas.net/evuas#Awareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Awareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#Awareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid15 .
+_:genid15 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid15 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Awareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Represents the gufo:Situation of the remote crew's cognitive state in response to an event."@en .
+<http://www.evuas.net/evuas#Awareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Awareness"@en .
+# 
+# http://www.evuas.net/evuas#Certificate
+<http://www.evuas.net/evuas#Certificate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Certificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Relator> .
+<http://www.evuas.net/evuas#Certificate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Certificate"@en .
+# 
+# http://www.evuas.net/evuas#Checklist
+<http://www.evuas.net/evuas#Checklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Checklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Checklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Checklist"@en .
+# 
+# http://www.evuas.net/evuas#ChecklistReading
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPF> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Reading> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid16 .
+_:genid16 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Checklist> .
+_:genid16 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid17 .
+_:genid17 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid17 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid18 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ChecklistReading> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ChecklistReading"@en .
+# 
+# http://www.evuas.net/evuas#ChecklistRequest
+<http://www.evuas.net/evuas#ChecklistRequest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ChecklistRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPNF> .
+<http://www.evuas.net/evuas#ChecklistRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid19 .
+_:genid19 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Checklist> .
+_:genid19 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ChecklistRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid20 .
+_:genid20 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid20 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ChecklistRequest> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ChecklistRequest"@en .
+# 
+# http://www.evuas.net/evuas#CommToATC
+<http://www.evuas.net/evuas#CommToATC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CommToATC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#CommToATC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid21 .
+_:genid21 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#ATCOfficer> .
+_:genid21 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToATC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid23 .
+_:genid23 <http://www.w3.org/2002/07/owl#unionOf> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid22 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToATC> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToATC"@en .
+# 
+# http://www.evuas.net/evuas#CommToPF
+<http://www.evuas.net/evuas#CommToPF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#CommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid26 .
+_:genid26 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid26 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToPF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToPF"@en .
+# 
+# http://www.evuas.net/evuas#CommToPNF
+<http://www.evuas.net/evuas#CommToPNF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#CommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid27 .
+_:genid27 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid27 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToPNF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToPNF"@en .
+# 
+# http://www.evuas.net/evuas#CommToRC
+<http://www.evuas.net/evuas#CommToRC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CommToRC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#CommToRC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid28 .
+_:genid28 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid28 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToRC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid30 .
+_:genid30 <http://www.w3.org/2002/07/owl#unionOf> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#ATCOfficer> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid29 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CommToRC> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CommToRC"@en .
+# 
+# http://www.evuas.net/evuas#Communication
+<http://www.evuas.net/evuas#Communication> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Communication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#Communication> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Communication"@en .
+# 
+# http://www.evuas.net/evuas#Component
+<http://www.evuas.net/evuas#Component> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Component> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Component> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Component"@en .
+# 
+# http://www.evuas.net/evuas#ComponentAvailable
+<http://www.evuas.net/evuas#ComponentAvailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentStatus> .
+<http://www.evuas.net/evuas#ComponentAvailable> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.evuas.net/evuas#ComponentUnavailable> .
+<http://www.evuas.net/evuas#ComponentAvailable> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentAvailable"@en .
+# 
+# http://www.evuas.net/evuas#ComponentFailure
+<http://www.evuas.net/evuas#ComponentFailure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FailureEvent> .
+<http://www.evuas.net/evuas#ComponentFailure> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailure"@en .
+# 
+# http://www.evuas.net/evuas#ComponentFailureAlarm
+<http://www.evuas.net/evuas#ComponentFailureAlarm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentFailureAlarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Alarm> .
+<http://www.evuas.net/evuas#ComponentFailureAlarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid33 .
+_:genid33 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemotePilotConsole> .
+_:genid33 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDisplayedOn> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentFailureAlarm> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureAlarm"@en .
+# 
+# http://www.evuas.net/evuas#ComponentFailureAwareness
+<http://www.evuas.net/evuas#ComponentFailureAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentFailureAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FailureAwareness> .
+<http://www.evuas.net/evuas#ComponentFailureAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureAwareness"@en .
+# 
+# http://www.evuas.net/evuas#ComponentFailureTriggering
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid34 .
+_:genid34 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#InstructorController> .
+_:genid34 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid35 .
+_:genid35 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid35 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid36 .
+_:genid36 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#ComponentFailure> .
+_:genid36 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#triggers> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentFailureTriggering> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentFailureTriggering"@en .
+# 
+# http://www.evuas.net/evuas#ComponentRecovery
+<http://www.evuas.net/evuas#ComponentRecovery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentRecovery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#RecoveryEvent> .
+<http://www.evuas.net/evuas#ComponentRecovery> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecovery"@en .
+# 
+# http://www.evuas.net/evuas#ComponentRecoveryAwareness
+<http://www.evuas.net/evuas#ComponentRecoveryAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentRecoveryAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#RecoveryAwareness> .
+<http://www.evuas.net/evuas#ComponentRecoveryAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecoveryAwareness"@en .
+# 
+# http://www.evuas.net/evuas#ComponentRecoveryTriggering
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid37 .
+_:genid37 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#InstructorController> .
+_:genid37 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid38 .
+_:genid38 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid38 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid39 .
+_:genid39 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#ComponentRecovery> .
+_:genid39 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#triggers> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ComponentRecoveryTriggering> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentRecoveryTriggering"@en .
+# 
+# http://www.evuas.net/evuas#ComponentStatus
+<http://www.evuas.net/evuas#ComponentStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#ComponentStatus> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentStatus"@en .
+# 
+# http://www.evuas.net/evuas#ComponentUnavailable
+<http://www.evuas.net/evuas#ComponentUnavailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ComponentUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentStatus> .
+<http://www.evuas.net/evuas#ComponentUnavailable> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ComponentUnavailable"@en .
+# 
+# http://www.evuas.net/evuas#CruisePhase
+<http://www.evuas.net/evuas#CruisePhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CruisePhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightPhase> .
+<http://www.evuas.net/evuas#CruisePhase> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CruisePhase"@en .
+# 
+# http://www.evuas.net/evuas#CruisePlan
+<http://www.evuas.net/evuas#CruisePlan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#CruisePlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#CruisePlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid40 .
+_:genid40 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPlan> .
+_:genid40 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPartOf> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#CruisePlan> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "CruisePlan"@en .
+# 
+# http://www.evuas.net/evuas#DescentChecklist
+<http://www.evuas.net/evuas#DescentChecklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#DescentChecklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#NormalProcedures> .
+<http://www.evuas.net/evuas#DescentChecklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "DescentChecklist"@en .
+# 
+# http://www.evuas.net/evuas#DroneOperator
+<http://www.evuas.net/evuas#DroneOperator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#DroneOperator> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#DroneOperator> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "DroneOperator"@en .
+# 
+# http://www.evuas.net/evuas#EmergencyProcedures
+<http://www.evuas.net/evuas#EmergencyProcedures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#EmergencyProcedures> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Checklist> .
+<http://www.evuas.net/evuas#EmergencyProcedures> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "EmergencyProcedures"@en .
+# 
+# http://www.evuas.net/evuas#Endurant
+<http://www.evuas.net/evuas#Endurant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Endurant> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Endurant"@en .
+# 
+# http://www.evuas.net/evuas#Event
+<http://www.evuas.net/evuas#Event> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Event> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Type whose instances are events."@en .
+<http://www.evuas.net/evuas#Event> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Event"@en .
+# 
+# http://www.evuas.net/evuas#Examiner
+<http://www.evuas.net/evuas#Examiner> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Examiner> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#Examiner> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid41 .
+_:genid41 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Pilot> .
+_:genid41 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#examines> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Examiner> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Examiner"@en .
+# 
+# http://www.evuas.net/evuas#ExaminerCertificate
+<http://www.evuas.net/evuas#ExaminerCertificate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ExaminerCertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Certificate> .
+<http://www.evuas.net/evuas#ExaminerCertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid42 .
+_:genid42 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NAA> .
+_:genid42 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedBy> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ExaminerCertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid43 .
+_:genid43 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Examiner> .
+_:genid43 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedTo> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#ExaminerCertificate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ExaminerCertificate"@en .
+# 
+# http://www.evuas.net/evuas#FICertificate
+<http://www.evuas.net/evuas#FICertificate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Certificate> .
+<http://www.evuas.net/evuas#FICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid44 .
+_:genid44 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NAA> .
+_:genid44 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedBy> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid45 .
+_:genid45 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid45 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedTo> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FICertificate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FICertificate"@en .
+# 
+# http://www.evuas.net/evuas#FailureAwareness
+<http://www.evuas.net/evuas#FailureAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FailureAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Awareness> .
+<http://www.evuas.net/evuas#FailureAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureAwareness"@en .
+# 
+# http://www.evuas.net/evuas#FailureComm
+<http://www.evuas.net/evuas#FailureComm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FailureComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#FailureComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid46 .
+_:genid46 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FailureEvent> .
+_:genid46 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#addresses> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FailureComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid47 .
+_:genid47 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FailureAwareness> .
+_:genid47 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FailureComm> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureComm"@en .
+# 
+# http://www.evuas.net/evuas#FailureCommToPF
+<http://www.evuas.net/evuas#FailureCommToPF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FailureCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPF> .
+<http://www.evuas.net/evuas#FailureCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FailureComm> .
+<http://www.evuas.net/evuas#FailureCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid48 .
+_:genid48 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid48 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FailureCommToPF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureCommToPF"@en .
+# 
+# http://www.evuas.net/evuas#FailureCommToPNF
+<http://www.evuas.net/evuas#FailureCommToPNF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FailureCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPNF> .
+<http://www.evuas.net/evuas#FailureCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FailureComm> .
+<http://www.evuas.net/evuas#FailureCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid49 .
+_:genid49 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid49 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FailureCommToPNF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureCommToPNF"@en .
+# 
+# http://www.evuas.net/evuas#FailureEvent
+<http://www.evuas.net/evuas#FailureEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FailureEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Event> .
+<http://www.evuas.net/evuas#FailureEvent> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FailureEvent"@en .
+# 
+# http://www.evuas.net/evuas#Flight
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid50 .
+_:genid50 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#LandingSurface> .
+_:genid50 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasArrivalSite> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid51 .
+_:genid51 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TakeOffSurface> .
+_:genid51 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasDepartureSite> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid52 .
+_:genid52 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAV> .
+_:genid52 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasUAVFlown> .
+_:genid52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid53 .
+_:genid53 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid53 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isExecutedBy> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Flight> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid54 .
+_:genid54 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Mission> .
+_:genid54 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isFlightOf> .
+_:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Flight> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Flight"@en .
+# 
+# http://www.evuas.net/evuas#FlightInstructor
+<http://www.evuas.net/evuas#FlightInstructor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightInstructor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#FlightInstructor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid55 .
+_:genid55 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Mission> .
+_:genid55 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#monitors> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightInstructor> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightInstructor"@en .
+# 
+# http://www.evuas.net/evuas#FlightMode
+<http://www.evuas.net/evuas#FlightMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Aspect> .
+<http://www.evuas.net/evuas#FlightMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#FlightMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid56 .
+_:genid56 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAS> .
+_:genid56 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#inheresIn> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightMode"@en .
+# 
+# http://www.evuas.net/evuas#FlightModeActive
+<http://www.evuas.net/evuas#FlightModeActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightModeActive> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#FlightModeActive> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid57 .
+_:genid57 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightMode> .
+_:genid57 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeActive> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeActive"@en .
+# 
+# http://www.evuas.net/evuas#FlightModeRequest
+<http://www.evuas.net/evuas#FlightModeRequest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightModeRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPNF> .
+<http://www.evuas.net/evuas#FlightModeRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid58 .
+_:genid58 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightMode> .
+_:genid58 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeRequest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid59 .
+_:genid59 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid59 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeRequest> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeRequest"@en .
+# 
+# http://www.evuas.net/evuas#FlightModeSelection
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid60 .
+_:genid60 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightModeActive> .
+_:genid60 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid61 .
+_:genid61 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemotePilotConsole> .
+_:genid61 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid62 .
+_:genid62 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid62 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid63 .
+_:genid63 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightModeActive> .
+_:genid63 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightModeSelection> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightModeSelection"@en .
+# 
+# http://www.evuas.net/evuas#FlightPhase
+<http://www.evuas.net/evuas#FlightPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#FlightPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid64 .
+_:genid64 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Flight> .
+_:genid64 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightPhase> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPhase"@en .
+# 
+# http://www.evuas.net/evuas#FlightPhaseTransition
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid65 .
+_:genid65 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPhase> .
+_:genid65 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid66 .
+_:genid66 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid67 .
+_:genid67 <http://www.w3.org/2002/07/owl#unionOf> _:genid69 .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid68 .
+_:genid68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Autopilot> .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid67 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid66 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid70 .
+_:genid70 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPhase> .
+_:genid70 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid70 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightPhaseTransition> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPhaseTransition"@en .
+# 
+# http://www.evuas.net/evuas#FlightPlan
+<http://www.evuas.net/evuas#FlightPlan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#FlightPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#FlightPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid71 .
+_:genid71 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPlan> .
+_:genid71 <http://www.w3.org/2002/07/owl#onProperty> _:genid72 .
+_:genid72 <http://www.w3.org/2002/07/owl#inverseOf> <http://www.evuas.net/evuas#hasPlannedRoute> .
+_:genid71 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#FlightPlan> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "FlightPlan"@en .
+# 
+# http://www.evuas.net/evuas#GCS
+<http://www.evuas.net/evuas#GCS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GCS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#GCS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid73 .
+_:genid73 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAS> .
+_:genid73 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isSubsystemOf> .
+_:genid73 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GCS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Ground Control Station"@en .
+<http://www.evuas.net/evuas#GCS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GCS"@en .
+# 
+# http://www.evuas.net/evuas#GNSS
+<http://www.evuas.net/evuas#GNSS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GNSS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Component> .
+<http://www.evuas.net/evuas#GNSS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid74 .
+_:genid74 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAV> .
+_:genid74 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isComponentOf> .
+_:genid74 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GNSS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GNSS"@en .
+# 
+# http://www.evuas.net/evuas#GPS
+<http://www.evuas.net/evuas#GPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#GNSS> .
+<http://www.evuas.net/evuas#GPS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid75 .
+_:genid75 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSStatus> .
+_:genid75 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#standsIn> .
+_:genid75 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPS"@en .
+# 
+# http://www.evuas.net/evuas#GPSAvailable
+<http://www.evuas.net/evuas#GPSAvailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentAvailable> .
+<http://www.evuas.net/evuas#GPSAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#GPSStatus> .
+<http://www.evuas.net/evuas#GPSAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid76 .
+_:genid76 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPS> .
+_:genid76 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid76 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSAvailable> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSAvailable"@en .
+# 
+# http://www.evuas.net/evuas#GPSFailChecklist
+<http://www.evuas.net/evuas#GPSFailChecklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSFailChecklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#AbnormalProcedures> .
+<http://www.evuas.net/evuas#GPSFailChecklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailChecklist"@en .
+# 
+# http://www.evuas.net/evuas#GPSFailure
+<http://www.evuas.net/evuas#GPSFailure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentFailure> .
+<http://www.evuas.net/evuas#GPSFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid77 .
+_:genid77 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSUnavailable> .
+_:genid77 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid77 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid78 .
+_:genid78 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSAvailable> .
+_:genid78 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid78 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSFailure> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailure"@en .
+# 
+# http://www.evuas.net/evuas#GPSFailureAwareness
+<http://www.evuas.net/evuas#GPSFailureAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSFailureAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentFailureAwareness> .
+<http://www.evuas.net/evuas#GPSFailureAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailureAwareness"@en .
+# 
+# http://www.evuas.net/evuas#GPSFailureTriggering
+<http://www.evuas.net/evuas#GPSFailureTriggering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentFailureTriggering> .
+<http://www.evuas.net/evuas#GPSFailureTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid79 .
+_:genid79 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSFailure> .
+_:genid79 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#triggers> .
+_:genid79 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSFailureTriggering> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSFailureTriggering"@en .
+# 
+# http://www.evuas.net/evuas#GPSRecovery
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentRecovery> .
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid80 .
+_:genid80 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSAvailable> .
+_:genid80 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid80 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid81 .
+_:genid81 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NoGPSFix> .
+_:genid81 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#extinguishes> .
+_:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid82 .
+_:genid82 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSUnavailable> .
+_:genid82 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid82 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSRecovery> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecovery"@en .
+# 
+# http://www.evuas.net/evuas#GPSRecoveryAwareness
+<http://www.evuas.net/evuas#GPSRecoveryAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSRecoveryAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentRecoveryAwareness> .
+<http://www.evuas.net/evuas#GPSRecoveryAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecoveryAwareness"@en .
+# 
+# http://www.evuas.net/evuas#GPSRecoveryTriggering
+<http://www.evuas.net/evuas#GPSRecoveryTriggering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentRecoveryTriggering> .
+<http://www.evuas.net/evuas#GPSRecoveryTriggering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid83 .
+_:genid83 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSRecovery> .
+_:genid83 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#triggers> .
+_:genid83 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSRecoveryTriggering> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSRecoveryTriggering"@en .
+# 
+# http://www.evuas.net/evuas#GPSStatus
+<http://www.evuas.net/evuas#GPSStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentStatus> .
+<http://www.evuas.net/evuas#GPSStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid84 .
+_:genid84 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPS> .
+_:genid84 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid84 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSStatus> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSStatus"@en .
+# 
+# http://www.evuas.net/evuas#GPSUnavailable
+<http://www.evuas.net/evuas#GPSUnavailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#GPSUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentUnavailable> .
+<http://www.evuas.net/evuas#GPSUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#GPSStatus> .
+<http://www.evuas.net/evuas#GPSUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid85 .
+_:genid85 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPS> .
+_:genid85 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid85 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#GPSUnavailable> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "GPSUnavailable"@en .
+# 
+# http://www.evuas.net/evuas#InFlightBriefing
+<http://www.evuas.net/evuas#InFlightBriefing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#InFlightBriefing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#InFlightBriefing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid86 .
+_:genid86 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid86 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid86 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#InFlightBriefing> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InFlightBriefing"@en .
+# 
+# http://www.evuas.net/evuas#InstructorController
+<http://www.evuas.net/evuas#InstructorController> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#InstructorController> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#InstructorController> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid87 .
+_:genid87 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid88 .
+_:genid88 <http://www.w3.org/2002/07/owl#unionOf> _:genid90 .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid89 .
+_:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#ComponentRecoveryTriggering> .
+_:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#ComponentFailureTriggering> .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid87 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isInvolvedIn> .
+_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#InstructorController> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid91 .
+_:genid91 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid91 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isUsedBy> .
+_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#InstructorController> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InstructorController"@en .
+# 
+# http://www.evuas.net/evuas#InstructorMessage
+<http://www.evuas.net/evuas#InstructorMessage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#InstructorMessage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Message> .
+<http://www.evuas.net/evuas#InstructorMessage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid92 .
+_:genid92 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid92 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isSentBy> .
+_:genid92 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#InstructorMessage> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "InstructorMessage"@en .
+# 
+# http://www.evuas.net/evuas#LandingChecklist
+<http://www.evuas.net/evuas#LandingChecklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#LandingChecklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#NormalProcedures> .
+<http://www.evuas.net/evuas#LandingChecklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingChecklist"@en .
+# 
+# http://www.evuas.net/evuas#LandingPhase
+<http://www.evuas.net/evuas#LandingPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#LandingPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightPhase> .
+<http://www.evuas.net/evuas#LandingPhase> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingPhase"@en .
+# 
+# http://www.evuas.net/evuas#LandingPlan
+<http://www.evuas.net/evuas#LandingPlan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#LandingPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#LandingPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid93 .
+_:genid93 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPlan> .
+_:genid93 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPartOf> .
+_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#LandingPlan> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingPlan"@en .
+# 
+# http://www.evuas.net/evuas#LandingSurface
+<http://www.evuas.net/evuas#LandingSurface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#LandingSurface> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#LandingSurface> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid94 .
+_:genid94 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PointLocation> .
+_:genid94 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasLocation> .
+_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#LandingSurface> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "LandingSurface"@en .
+# 
+# http://www.evuas.net/evuas#ManualMode
+<http://www.evuas.net/evuas#ManualMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#ManualMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightMode> .
+<http://www.evuas.net/evuas#ManualMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "\"In manual mode, drones are regulated all the time through a Remote Control (RC) usually known as telemetry, within Visual Line Of Sight (VLOS) and do not require GPS for guidance.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"@en .
+<http://www.evuas.net/evuas#ManualMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "ManualMode"@en .
+# 
+# http://www.evuas.net/evuas#Message
+<http://www.evuas.net/evuas#Message> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Message> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Message> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Message"@en .
+# 
+# http://www.evuas.net/evuas#MessageReading
+<http://www.evuas.net/evuas#MessageReading> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MessageReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Reading> .
+<http://www.evuas.net/evuas#MessageReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid95 .
+_:genid95 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Message> .
+_:genid95 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#involves> .
+_:genid95 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MessageReading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid96 .
+_:genid96 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid97 .
+_:genid97 <http://www.w3.org/2002/07/owl#unionOf> _:genid99 .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid98 .
+_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid96 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid96 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MessageReading> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MessageReading"@en .
+# 
+# http://www.evuas.net/evuas#Mission
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid100 .
+_:genid100 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid100 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isConductedBy> .
+_:genid100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid101 .
+_:genid101 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid101 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isMonitoredBy> .
+_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid102 .
+_:genid102 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#DroneOperator> .
+_:genid102 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isOperatedBy> .
+_:genid102 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Mission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid103 .
+_:genid103 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionStatus> .
+_:genid103 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#standsIn> .
+_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#Mission> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Mission"@en .
+# 
+# http://www.evuas.net/evuas#MissionAborted
+<http://www.evuas.net/evuas#MissionAborted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionAborted> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionAborted> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionAborted"@en .
+# 
+# http://www.evuas.net/evuas#MissionAbortion
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid104 .
+_:genid104 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionAborted> .
+_:genid104 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid105 .
+_:genid105 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid106 .
+_:genid106 <http://www.w3.org/2002/07/owl#unionOf> _:genid109 .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid108 .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid107 .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#TakeOffPhase> .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#LandingPhase> .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#CruisePhase> .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid106 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid105 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid110 .
+_:genid110 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid111 .
+_:genid111 <http://www.w3.org/2002/07/owl#unionOf> _:genid113 .
+_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid112 .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#GPSUnavailable> .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#GPSAvailable> .
+_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid110 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid110 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid114 .
+_:genid114 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid115 .
+_:genid115 <http://www.w3.org/2002/07/owl#unionOf> _:genid117 .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid116 .
+_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionSuspended> .
+_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid114 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionAbortion> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionAbortion"@en .
+# 
+# http://www.evuas.net/evuas#MissionBeingReplanned
+<http://www.evuas.net/evuas#MissionBeingReplanned> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionBeingReplanned> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionBeingReplanned> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionBeingReplanned"@en .
+# 
+# http://www.evuas.net/evuas#MissionCancellation
+<http://www.evuas.net/evuas#MissionCancellation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionCancellation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionCancellation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid118 .
+_:genid118 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionCancelled> .
+_:genid118 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCancellation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid119 .
+_:genid119 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionScheduled> .
+_:genid119 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCancellation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCancellation"@en .
+# 
+# http://www.evuas.net/evuas#MissionCancelled
+<http://www.evuas.net/evuas#MissionCancelled> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionCancelled> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionCancelled> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCancelled"@en .
+# 
+# http://www.evuas.net/evuas#MissionCompleted
+<http://www.evuas.net/evuas#MissionCompleted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionCompleted> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionCompleted> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCompleted"@en .
+# 
+# http://www.evuas.net/evuas#MissionCompletion
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid120 .
+_:genid120 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionCompleted> .
+_:genid120 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid120 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid121 .
+_:genid121 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#LandingPhase> .
+_:genid121 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid122 .
+_:genid122 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid122 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid123 .
+_:genid123 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid124 .
+_:genid124 <http://www.w3.org/2002/07/owl#unionOf> _:genid126 .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid125 .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#GPSUnavailable> .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#GPSAvailable> .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid123 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionCompletion> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionCompletion"@en .
+# 
+# http://www.evuas.net/evuas#MissionInitiation
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid127 .
+_:genid127 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSAvailable> .
+_:genid127 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid128 .
+_:genid128 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid128 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid129 .
+_:genid129 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionScheduled> .
+_:genid129 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionInitiation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionInitiation"@en .
+# 
+# http://www.evuas.net/evuas#MissionOngoing
+<http://www.evuas.net/evuas#MissionOngoing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionOngoing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionOngoing> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionOngoing"@en .
+# 
+# http://www.evuas.net/evuas#MissionReplanning
+<http://www.evuas.net/evuas#MissionReplanning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionReplanning> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionReplanning> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid130 .
+_:genid130 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionBeingReplanned> .
+_:genid130 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionReplanning> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid131 .
+_:genid131 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid132 .
+_:genid132 <http://www.w3.org/2002/07/owl#unionOf> _:genid134 .
+_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid133 .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionSuspended> .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid131 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionReplanning> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionReplanning"@en .
+# 
+# http://www.evuas.net/evuas#MissionResumption
+<http://www.evuas.net/evuas#MissionResumption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid135 .
+_:genid135 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid135 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid136 .
+_:genid136 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid137 .
+_:genid137 <http://www.w3.org/2002/07/owl#unionOf> _:genid139 .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid138 .
+_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionSuspended> .
+_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#MissionBeingReplanned> .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid136 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionResumption> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionResumption"@en .
+# 
+# http://www.evuas.net/evuas#MissionScheduled
+<http://www.evuas.net/evuas#MissionScheduled> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionScheduled> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionScheduled> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionScheduled"@en .
+# 
+# http://www.evuas.net/evuas#MissionStatus
+<http://www.evuas.net/evuas#MissionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#MissionStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid140 .
+_:genid140 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Mission> .
+_:genid140 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionStatus> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionStatus"@en .
+# 
+# http://www.evuas.net/evuas#MissionStatusAssessment
+<http://www.evuas.net/evuas#MissionStatusAssessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionStatusAssessment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#MissionStatusAssessment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid141 .
+_:genid141 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid142 .
+_:genid142 <http://www.w3.org/2002/07/owl#unionOf> _:genid145 .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid144 .
+_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid143 .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#FlightInstructor> .
+_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#AuthorizedDroneSchool> .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid141 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionStatusAssessment> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionStatusAssessment"@en .
+# 
+# http://www.evuas.net/evuas#MissionSuspended
+<http://www.evuas.net/evuas#MissionSuspended> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionSuspended> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatus> .
+<http://www.evuas.net/evuas#MissionSuspended> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionSuspended"@en .
+# 
+# http://www.evuas.net/evuas#MissionSuspension
+<http://www.evuas.net/evuas#MissionSuspension> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#MissionStatusAssessment> .
+<http://www.evuas.net/evuas#MissionSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid146 .
+_:genid146 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionSuspended> .
+_:genid146 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid147 .
+_:genid147 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionOngoing> .
+_:genid147 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionSuspension> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionSuspension"@en .
+# 
+# http://www.evuas.net/evuas#MissionTask
+<http://www.evuas.net/evuas#MissionTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#MissionTask> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#MissionTask> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid148 .
+_:genid148 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid148 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isExecutedBy> .
+_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionTask> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid149 .
+_:genid149 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskStatus> .
+_:genid149 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#standsIn> .
+_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#MissionTask> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "MissionTask"@en .
+# 
+# http://www.evuas.net/evuas#NAA
+<http://www.evuas.net/evuas#NAA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#NAA> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#NAA> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "National Aviation Authority"@en .
+<http://www.evuas.net/evuas#NAA> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NAA"@en .
+# 
+# http://www.evuas.net/evuas#NoGPSFix
+<http://www.evuas.net/evuas#NoGPSFix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#NoGPSFix> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#ComponentFailureAlarm> .
+<http://www.evuas.net/evuas#NoGPSFix> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid150 .
+_:genid150 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GPSFailure> .
+_:genid150 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isGeneratedIn> .
+_:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#NoGPSFix> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NoGPSFix"@en .
+# 
+# http://www.evuas.net/evuas#NormalProcedures
+<http://www.evuas.net/evuas#NormalProcedures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#NormalProcedures> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Checklist> .
+<http://www.evuas.net/evuas#NormalProcedures> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "NormalProcedures"@en .
+# 
+# http://www.evuas.net/evuas#Object
+<http://www.evuas.net/evuas#Object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Object> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#Object> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Kind identifying any physical object."@en .
+<http://www.evuas.net/evuas#Object> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Object"@en .
+# 
+# http://www.evuas.net/evuas#Pilot
+<http://www.evuas.net/evuas#Pilot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Pilot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#Pilot> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Pilot"@en .
+# 
+# http://www.evuas.net/evuas#PilotFlying
+<http://www.evuas.net/evuas#PilotFlying> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PilotFlying> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#PilotFlying> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.evuas.net/evuas#PilotNonFlying> .
+<http://www.evuas.net/evuas#PilotFlying> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PilotFlying"@en .
+# 
+# http://www.evuas.net/evuas#PilotLicence
+<http://www.evuas.net/evuas#PilotLicence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PilotLicence> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Relator> .
+<http://www.evuas.net/evuas#PilotLicence> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid151 .
+_:genid151 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NAA> .
+_:genid151 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedBy> .
+_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#PilotLicence> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid152 .
+_:genid152 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Pilot> .
+_:genid152 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedTo> .
+_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+# 
+# http://www.evuas.net/evuas#PilotNonFlying
+<http://www.evuas.net/evuas#PilotNonFlying> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PilotNonFlying> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Pilot> .
+<http://www.evuas.net/evuas#PilotNonFlying> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PilotNonFlying"@en .
+# 
+# http://www.evuas.net/evuas#PointLocation
+<http://www.evuas.net/evuas#PointLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PointLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#PointLocation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PointLocation"@en .
+# 
+# http://www.evuas.net/evuas#PreFlightBriefing
+<http://www.evuas.net/evuas#PreFlightBriefing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PreFlightBriefing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToRC> .
+<http://www.evuas.net/evuas#PreFlightBriefing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid153 .
+_:genid153 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid153 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isDeliveredTo> .
+_:genid153 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#PreFlightBriefing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid154 .
+_:genid154 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> .
+_:genid154 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#PreFlightBriefing> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PreFlightBriefing"@en .
+# 
+# http://www.evuas.net/evuas#PreFlightChecklist
+<http://www.evuas.net/evuas#PreFlightChecklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#PreFlightChecklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#NormalProcedures> .
+<http://www.evuas.net/evuas#PreFlightChecklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "PreFlightChecklist"@en .
+# 
+# http://www.evuas.net/evuas#Reading
+<http://www.evuas.net/evuas#Reading> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Reading> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#Reading> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Reading"@en .
+# 
+# http://www.evuas.net/evuas#RecoveryAwareness
+<http://www.evuas.net/evuas#RecoveryAwareness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RecoveryAwareness> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Awareness> .
+<http://www.evuas.net/evuas#RecoveryAwareness> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryAwareness"@en .
+# 
+# http://www.evuas.net/evuas#RecoveryComm
+<http://www.evuas.net/evuas#RecoveryComm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RecoveryComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Communication> .
+<http://www.evuas.net/evuas#RecoveryComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid155 .
+_:genid155 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RecoveryEvent> .
+_:genid155 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#addresses> .
+_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RecoveryComm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid156 .
+_:genid156 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#RecoveryAwareness> .
+_:genid156 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid156 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RecoveryComm> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryComm"@en .
+# 
+# http://www.evuas.net/evuas#RecoveryCommToPF
+<http://www.evuas.net/evuas#RecoveryCommToPF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RecoveryCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPF> .
+<http://www.evuas.net/evuas#RecoveryCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#RecoveryComm> .
+<http://www.evuas.net/evuas#RecoveryCommToPF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid157 .
+_:genid157 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid157 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RecoveryCommToPF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryCommToPF"@en .
+# 
+# http://www.evuas.net/evuas#RecoveryCommToPNF
+<http://www.evuas.net/evuas#RecoveryCommToPNF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RecoveryCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#CommToPNF> .
+<http://www.evuas.net/evuas#RecoveryCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#RecoveryComm> .
+<http://www.evuas.net/evuas#RecoveryCommToPNF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid158 .
+_:genid158 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid158 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RecoveryCommToPNF> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryCommToPNF"@en .
+# 
+# http://www.evuas.net/evuas#RecoveryEvent
+<http://www.evuas.net/evuas#RecoveryEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RecoveryEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Event> .
+<http://www.evuas.net/evuas#RecoveryEvent> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RecoveryEvent"@en .
+# 
+# http://www.evuas.net/evuas#Relator
+<http://www.evuas.net/evuas#Relator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Relator> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#Relator> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Relator"@en .
+# 
+# http://www.evuas.net/evuas#RemoteCrew
+<http://www.evuas.net/evuas#RemoteCrew> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RemoteCrew> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#RemoteCrew> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid159 .
+_:genid159 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid159 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid162 .
+_:genid162 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid160 .
+_:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid161 .
+_:genid161 <http://www.w3.org/2002/07/owl#onClass> <http://www.evuas.net/evuas#PilotNonFlying> .
+_:genid161 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid161 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasMember> .
+_:genid161 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid162 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid163 .
+_:genid163 <http://www.w3.org/2002/07/owl#onClass> <http://www.evuas.net/evuas#PilotFlying> .
+_:genid163 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid163 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasMember> .
+_:genid163 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid162 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+<http://www.evuas.net/evuas#RemoteCrew> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RemoteCrew"@en .
+# 
+# http://www.evuas.net/evuas#RemotePilotConsole
+<http://www.evuas.net/evuas#RemotePilotConsole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#RemotePilotConsole> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Component> .
+<http://www.evuas.net/evuas#RemotePilotConsole> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid164 .
+_:genid164 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#GCS> .
+_:genid164 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isComponentOf> .
+_:genid164 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RemotePilotConsole> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid165 .
+_:genid165 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Pilot> .
+_:genid165 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isUsedBy> .
+_:genid165 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#RemotePilotConsole> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "RemotePilotConsole"@en .
+# 
+# http://www.evuas.net/evuas#SemiAutonomousMode
+<http://www.evuas.net/evuas#SemiAutonomousMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#SemiAutonomousMode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightMode> .
+<http://www.evuas.net/evuas#SemiAutonomousMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "\"Drones in semi-autonomous assisted mode are governed by a ground operator, with assistance from the autopilot, constituting various sensors including GPS.\" (Khan et al. \"On GPS spoofing of aerial platforms: a review of threats, challenges, methodologies, and future research directions\", 2021)"@en .
+<http://www.evuas.net/evuas#SemiAutonomousMode> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "SemiAutonomousMode"@en .
+# 
+# http://www.evuas.net/evuas#Situation
+<http://www.evuas.net/evuas#Situation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#Situation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "Loan frome gUFO. In EvUAS, an Activity or an Event brings about a Situation and terminates another Situation. A Situation has duration in time which can be deducted from the time instants defining the time interval in which the Activity or the Event takes place."@en .
+<http://www.evuas.net/evuas#Situation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "Situation"@en .
+# 
+# http://www.evuas.net/evuas#TKICertificate
+<http://www.evuas.net/evuas#TKICertificate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TKICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Certificate> .
+<http://www.evuas.net/evuas#TKICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid166 .
+_:genid166 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#NAA> .
+_:genid166 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedBy> .
+_:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TKICertificate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid167 .
+_:genid167 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> .
+_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#issuedTo> .
+_:genid167 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TKICertificate> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TKICertificate"@en .
+# 
+# http://www.evuas.net/evuas#TakeOffChecklist
+<http://www.evuas.net/evuas#TakeOffChecklist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TakeOffChecklist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#NormalProcedures> .
+<http://www.evuas.net/evuas#TakeOffChecklist> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffChecklist"@en .
+# 
+# http://www.evuas.net/evuas#TakeOffPhase
+<http://www.evuas.net/evuas#TakeOffPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TakeOffPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#FlightPhase> .
+<http://www.evuas.net/evuas#TakeOffPhase> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffPhase"@en .
+# 
+# http://www.evuas.net/evuas#TakeOffPlan
+<http://www.evuas.net/evuas#TakeOffPlan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TakeOffPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#TakeOffPlan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid168 .
+_:genid168 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#FlightPlan> .
+_:genid168 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPartOf> .
+_:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TakeOffPlan> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffPlan"@en .
+# 
+# http://www.evuas.net/evuas#TakeOffSurface
+<http://www.evuas.net/evuas#TakeOffSurface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TakeOffSurface> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#TakeOffSurface> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid169 .
+_:genid169 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#PointLocation> .
+_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#hasLocation> .
+_:genid169 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TakeOffSurface> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TakeOffSurface"@en .
+# 
+# http://www.evuas.net/evuas#TaskAborted
+<http://www.evuas.net/evuas#TaskAborted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskAborted> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatus> .
+<http://www.evuas.net/evuas#TaskAborted> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskAborted"@en .
+# 
+# http://www.evuas.net/evuas#TaskAbortion
+<http://www.evuas.net/evuas#TaskAbortion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatusAssessment> .
+<http://www.evuas.net/evuas#TaskAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid170 .
+_:genid170 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskAborted> .
+_:genid170 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskAbortion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid171 .
+_:genid171 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid172 .
+_:genid172 <http://www.w3.org/2002/07/owl#unionOf> _:genid174 .
+_:genid174 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid173 .
+_:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#TaskSuspended> .
+_:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid174 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#TaskOngoing> .
+_:genid174 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid172 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid171 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid171 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskAbortion> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskAbortion"@en .
+# 
+# http://www.evuas.net/evuas#TaskCompleted
+<http://www.evuas.net/evuas#TaskCompleted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskCompleted> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatus> .
+<http://www.evuas.net/evuas#TaskCompleted> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskCompleted"@en .
+# 
+# http://www.evuas.net/evuas#TaskCompletion
+<http://www.evuas.net/evuas#TaskCompletion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatusAssessment> .
+<http://www.evuas.net/evuas#TaskCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid175 .
+_:genid175 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskCompleted> .
+_:genid175 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid175 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskCompletion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid176 .
+_:genid176 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskOngoing> .
+_:genid176 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid176 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskCompletion> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskCompletion"@en .
+# 
+# http://www.evuas.net/evuas#TaskInitiation
+<http://www.evuas.net/evuas#TaskInitiation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatusAssessment> .
+<http://www.evuas.net/evuas#TaskInitiation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid177 .
+_:genid177 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskOngoing> .
+_:genid177 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid177 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskInitiation> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskInitiation"@en .
+# 
+# http://www.evuas.net/evuas#TaskOngoing
+<http://www.evuas.net/evuas#TaskOngoing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskOngoing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatus> .
+<http://www.evuas.net/evuas#TaskOngoing> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskOngoing"@en .
+# 
+# http://www.evuas.net/evuas#TaskResumption
+<http://www.evuas.net/evuas#TaskResumption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatusAssessment> .
+<http://www.evuas.net/evuas#TaskResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid178 .
+_:genid178 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskOngoing> .
+_:genid178 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskResumption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid179 .
+_:genid179 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskSuspended> .
+_:genid179 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid179 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskResumption> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskResumption"@en .
+# 
+# http://www.evuas.net/evuas#TaskStatus
+<http://www.evuas.net/evuas#TaskStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Situation> .
+<http://www.evuas.net/evuas#TaskStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid180 .
+_:genid180 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#MissionTask> .
+_:genid180 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isStateOf> .
+_:genid180 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskStatus> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskStatus"@en .
+# 
+# http://www.evuas.net/evuas#TaskStatusAssessment
+<http://www.evuas.net/evuas#TaskStatusAssessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskStatusAssessment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Activity> .
+<http://www.evuas.net/evuas#TaskStatusAssessment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid181 .
+_:genid181 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid182 .
+_:genid182 <http://www.w3.org/2002/07/owl#unionOf> _:genid184 .
+_:genid184 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid183 .
+_:genid183 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid183 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#RemoteCrew> .
+_:genid183 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid184 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Autopilot> .
+_:genid184 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid182 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid181 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isPerformedBy> .
+_:genid181 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskStatusAssessment> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskStatusAssessment"@en .
+# 
+# http://www.evuas.net/evuas#TaskSuspended
+<http://www.evuas.net/evuas#TaskSuspended> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskSuspended> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatus> .
+<http://www.evuas.net/evuas#TaskSuspended> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskSuspended"@en .
+# 
+# http://www.evuas.net/evuas#TaskSuspension
+<http://www.evuas.net/evuas#TaskSuspension> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TaskSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#TaskStatusAssessment> .
+<http://www.evuas.net/evuas#TaskSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid185 .
+_:genid185 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskSuspended> .
+_:genid185 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#bringsAbout> .
+_:genid185 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskSuspension> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid186 .
+_:genid186 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#TaskOngoing> .
+_:genid186 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#terminates> .
+_:genid186 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#TaskSuspension> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TaskSuspension"@en .
+# 
+# http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor
+<http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Agent> .
+<http://www.evuas.net/evuas#TheoreticalKnowledgeInstructor> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "TheoreticalKnowledgeInstructor"@en .
+# 
+# http://www.evuas.net/evuas#UAS
+<http://www.evuas.net/evuas#UAS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#UAS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#UAS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid187 .
+_:genid187 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#Mission> .
+_:genid187 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isUASOf> .
+_:genid187 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#UAS> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAS"@en .
+# 
+# http://www.evuas.net/evuas#UAV
+<http://www.evuas.net/evuas#UAV> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#UAV> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Object> .
+<http://www.evuas.net/evuas#UAV> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid188 .
+_:genid188 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAS> .
+_:genid188 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isSubsystemOf> .
+_:genid188 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#UAV> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAV"@en .
+# 
+# http://www.evuas.net/evuas#UAVModel
+<http://www.evuas.net/evuas#UAVModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#UAVModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#UAVModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid189 .
+_:genid189 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAV> .
+_:genid189 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isUAVModelOf> .
+_:genid189 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#UAVModel> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Subkind of of gufo:Kind UAV."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+<http://www.evuas.net/evuas#UAVModel> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAVModel"@en .
+# 
+# http://www.evuas.net/evuas#UAVType
+<http://www.evuas.net/evuas#UAVType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.evuas.net/evuas#UAVType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.evuas.net/evuas#Endurant> .
+<http://www.evuas.net/evuas#UAVType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid190 .
+_:genid190 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.evuas.net/evuas#UAV> .
+_:genid190 <http://www.w3.org/2002/07/owl#onProperty> <http://www.evuas.net/evuas#isUAVTypeOf> .
+_:genid190 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.evuas.net/evuas#UAVType> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "A gufo:Subkind of of gufo:Kind UAV."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+<http://www.evuas.net/evuas#UAVType> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#label> "UAVType"@en .
+# 
+# http://www.evuas.net/evuasw3.org/2006/time#Interval
+<http://www.evuas.net/evuasw3.org/2006/time#Interval> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.evuas.net/evuas#ACRO
+<http://www.evuas.net/evuas#ACRO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#ACRO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#SemiAutonomousMode> .
+<http://www.evuas.net/evuas#ACRO> <http://www.evuas.net/evuas#needsGPS> "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#AUTO
+<http://www.evuas.net/evuas#AUTO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#AUTO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#AUTO> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#AUTOLAND
+<http://www.evuas.net/evuas#AUTOLAND> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#AUTOLAND> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#AUTOLAND> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#CIRCLE
+<http://www.evuas.net/evuas#CIRCLE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#CIRCLE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#CIRCLE> <http://www.evuas.net/evuas#needsGPS> "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#CRUISE
+<http://www.evuas.net/evuas#CRUISE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#CRUISE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#CRUISE> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#FBWA
+<http://www.evuas.net/evuas#FBWA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#FBWA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#SemiAutonomousMode> .
+<http://www.evuas.net/evuas#FBWA> <http://www.evuas.net/evuas#needsGPS> "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#FBWB
+<http://www.evuas.net/evuas#FBWB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#FBWB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#SemiAutonomousMode> .
+<http://www.evuas.net/evuas#FBWB> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#FixedWingDrone
+<http://www.evuas.net/evuas#FixedWingDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#FixedWingDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#UAVType> .
+# 
+# http://www.evuas.net/evuas#GUIDED
+<http://www.evuas.net/evuas#GUIDED> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#GUIDED> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#GUIDED> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#HybridDrone
+<http://www.evuas.net/evuas#HybridDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#HybridDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#UAVType> .
+<http://www.evuas.net/evuas#HybridDrone> <http://www.evuas.net/evuasw3.org/2000/01/rdf-schema#comment> "An evuas:UAVType that allows both configurations of fixed and rotary wings."^^<http://www.evuas.net/evuasw3.org/1999/02/22-rdf-syntax-ns#PlainLiteral> .
+# 
+# http://www.evuas.net/evuas#LOITER
+<http://www.evuas.net/evuas#LOITER> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#LOITER> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#LOITER> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#MANUAL
+<http://www.evuas.net/evuas#MANUAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#MANUAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#ManualMode> .
+<http://www.evuas.net/evuas#MANUAL> <http://www.evuas.net/evuas#needsGPS> "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#MultirotorDrone
+<http://www.evuas.net/evuas#MultirotorDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#MultirotorDrone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#UAVType> .
+# 
+# http://www.evuas.net/evuas#RTL
+<http://www.evuas.net/evuas#RTL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#RTL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#RTL> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#STABILIZE
+<http://www.evuas.net/evuas#STABILIZE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#STABILIZE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#SemiAutonomousMode> .
+<http://www.evuas.net/evuas#STABILIZE> <http://www.evuas.net/evuas#needsGPS> "false"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.evuas.net/evuas#TAKEOFF
+<http://www.evuas.net/evuas#TAKEOFF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.evuas.net/evuas#TAKEOFF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.evuas.net/evuas#AutonomousMode> .
+<http://www.evuas.net/evuas#TAKEOFF> <http://www.evuas.net/evuas#needsGPS> "true"^^<http://www.evuas.net/evuasw3.org/2001/XMLSchema#boolean> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid191 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid191 <http://www.w3.org/2002/07/owl#members> _:genid194 .
+_:genid194 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid193 .
+_:genid193 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid192 .
+_:genid192 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid192 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Situation> .
+_:genid192 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid193 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Event> .
+_:genid193 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid194 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.evuas.net/evuas#Endurant> .
+_:genid194 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
